@@ -21,6 +21,7 @@
   --EAM-BORDER: #dce8e6;
   --EAM-MUTED: #667783;
   --EAM-ACCENT: #d35f2d;
+  --EAM-CONTENT-WIDTH: 1370px;
 }
 
 body {
@@ -70,12 +71,12 @@ a:hover {
   border-radius: 6px;
 }
 
-#sidebar ul.topics > li.parent,
-#sidebar ul.topics > li.active {
+#sidebar ul.topics>li.parent,
+#sidebar ul.topics>li.active {
   background: var(--MENU-SECTIONS-ACTIVE-BG-color);
 }
 
-#sidebar ul li.active > a {
+#sidebar ul li.active>a {
   background: var(--MENU-SECTION-ACTIVE-CATEGORY-BG-color);
   color: var(--MENU-SECTION-ACTIVE-CATEGORY-color) !important;
 }
@@ -88,7 +89,7 @@ a:hover {
   color: var(--MENU-SECTIONS-LINK-HOVER-color);
 }
 
-#sidebar ul li.visited > a .read-icon {
+#sidebar ul li.visited>a .read-icon {
   color: var(--MENU-VISITED-color);
 }
 
@@ -97,7 +98,11 @@ a:hover {
 }
 
 #body .padding {
-  max-width: 1160px;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--EAM-CONTENT-WIDTH);
+  width: 100%;
 }
 
 #body-inner {
@@ -121,8 +126,10 @@ a:hover {
   align-items: center;
   color: #ffffff !important;
   display: flex;
-  gap: 0.75rem;
-  padding: 0.35rem 0;
+  flex-direction: column;
+  gap: 0.55rem;
+  justify-content: center;
+  padding: 0.45rem 0 0.25rem;
   text-decoration: none;
 }
 
@@ -242,4 +249,47 @@ pre {
 
 code {
   border-radius: 4px;
+}
+
+img[alt="Profile picture"],
+img[alt="Ảnh đại diện"] {
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 1.5rem 0 2rem;
+  border: 1px solid var(--EAM-BORDER);
+}
+
+.eam-logo:hover .eam-logo-title {
+  color: #f29d52;
+}
+
+.eam-logo-title {
+  color: #e9f4f3;
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.eam-logo-image {
+  display: block;
+  height: auto;
+  max-height: 76px;
+  max-width: 180px;
+  object-fit: contain;
+  width: 100%;
+}
+
+#body-inner p:has(> img)+p em {
+  color: var(--EAM-MUTED);
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  margin-top: -1.75rem;
+  text-align: center;
 }

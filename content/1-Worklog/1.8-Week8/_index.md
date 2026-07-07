@@ -1,54 +1,41 @@
 ---
 title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-06-08
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
+### Period: 08/06/2026 - 14/06/2026
 
 ### Week 8 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Broaden AWS knowledge across databases, scaling, networking and serverless edge computing.
+* Continue building out employee-facing features for the EAM Workspace project (Settings, Report, Feedback).
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Tasks carried out this week:
 
+* Completed the Cloud Quest - Cloud Citizen learning path.
+* Studied Amazon Relational Database Service (RDS).
+* Got familiar with Amazon Lightsail (deploying WordPress, PrestaShop and Akaunting).
+* Explored Amazon Lightsail Containers.
+* Practiced EC2 Auto Scaling with an Application Load Balancer (ALB) and tested different scaling strategies (Manual, Scheduled, Dynamic and Predictive Scaling).
+* Practiced Amazon CloudWatch (Metrics, Logs, Alarms).
+* Got familiar with hybrid DNS using Amazon Route 53 Resolver.
+* Got familiar with AWS CLI.
+* Explored Amazon DynamoDB as a NoSQL database.
+* Practiced Amazon ElastiCache for Redis (cluster mode).
+* Studied AWS Networking concepts more broadly.
+* Practiced combining Amazon S3 with Amazon CloudFront.
+* Practiced creating a Lambda@Edge function integrated with CloudFront and studied CloudFront Distributions.
+* Built out **Settings, Report and Feedback** features for the EAM Workspace project.
 
 ### Week 8 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Built and shipped the **Settings, Export options, Feedback portal, FAQ, Check-in/out and Login History** features for the project ([commit](https://github.com/dungg-z04/quanlidoanhnghiep/commit/676c2d6c78b5a8dd1e8313452ce280e15d37a01b)).
+* Improved the **Support Chatbox UI** and added its English translations.
+* Added missing English translations for management pages, forms, dialogs, tables, placeholders, FAQ content, seed data descriptions and profile sections, improving overall localization consistency across the application.
+* Resolved several **migration conflicts and duplicate table/seed data issues** introduced during team integration and updated the seed records accordingly.
+* Resolved routing, layout and employee-page merge conflicts created while integrating with teammates' branches.
+* Gained hands-on understanding of Auto Scaling strategies (manual vs. scheduled vs. dynamic vs. predictive) and how ALB distributes traffic across instances.
+* Understood when to choose DynamoDB vs. RDS and how ElastiCache for Redis can reduce database load.

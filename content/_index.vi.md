@@ -1,6 +1,6 @@
 ---
 title: "Báo cáo thực tập EAM Workspace"
-date: 2026-06-25
+date: 2026-06-15
 weight: 1
 chapter: false
 ---
@@ -13,15 +13,18 @@ chapter: false
 ### Thông tin sinh viên
 
 <div class="eam-profile">
-  <div class="eam-profile-item"><strong>Sinh viên</strong>Dung</div>
-  <div class="eam-profile-item"><strong>Dự án</strong>EAM Workspace</div>
-  <div class="eam-profile-item"><strong>Vai trò</strong>Frontend và tài liệu triển khai AWS</div>
-  <div class="eam-profile-item"><strong>Chương trình</strong>Workforce Bootcamp - First Cloud AI Journey</div>
-  <div class="eam-profile-item"><strong>Trường</strong>Đại học Sư phạm Kỹ thuật TP.HCM</div>
-  <div class="eam-profile-item"><strong>Ngành</strong>Công nghệ thông tin</div>
+  <div class="eam-profile-item"><strong>Họ và tên</strong>Nguyễn Bảo Lợi</div>
+  <div class="eam-profile-item"><strong>Số điện thoại</strong>0902621440</div>
+  <div class="eam-profile-item"><strong>Email</strong>loi.nguyenbao02@gmail.com</div>
+  <div class="eam-profile-item"><strong>Trường</strong>HUTECH - Đại học Công nghệ TP.HCM</div>
+  <div class="eam-profile-item"><strong>Ngành</strong>Công nghệ Thông tin</div>
+  <div class="eam-profile-item"><strong>Lớp</strong>22DTHH1</div>
+  <div class="eam-profile-item"><strong>Đơn vị thực tập</strong>Công ty TNHH Amazon Web Services Việt Nam</div>
+  <div class="eam-profile-item"><strong>Vị trí thực tập</strong>Workforce Bootcamp - First Cloud AI Journey</div>
+  <div class="eam-profile-item"><strong>Thời gian thực tập</strong>Từ 04/05/2026 đến 10/07/2026</div>
 </div>
 
-![Ảnh đại diện](/images/avatar.png)
+![Ảnh đại diện](/images/MyAvatar.jpg)
 
 ### Nội dung báo cáo
 

@@ -1,123 +1,102 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-06-06
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-
-# Summary Report: â€œGenAI-powered App-DB Modernization workshopâ€
+# Summary Report: "AWS Community Day"
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Share practical knowledge on containerization fundamentals (Docker).
+- Showcase a student-built AI/security project combining AWS WAF and Machine Learning.
+- Demonstrate a real-time multiplayer game architecture built on AWS serverless services.
+- Reinforce essential teamwork principles for project-based work.
+- Introduce GraphRAG as an advanced way to combine knowledge graphs with generative AI on AWS.
+- Share a real career journey from IT Helpdesk into Cloud/DevOps, with practical career advice.
 
 ### Speakers
 
-- **Jignesh Shah** â€“ Director, Open Source Databases
-- **Erica Liu** â€“ Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** â€“ Assc. Specialist SA, Serverless Amazon Web Services
+- **Bao Huynh** - Junior Cloud Native Developer at Endava Vietnam / Founder at ITea Lab - "Docker – A Containerization Technology"
+- **Le Hoang Gia Đai** - Final-year student at HUTECH, AWS G3 Team - "Machine Learning-based Network Intrusion Detection System (NIDS) on AWS"
+- **Nguyen Quoc Bao** - "Multiplayer in the Cloud: Connecting Godot Clients with AWS WebSockets"
+- **Truong Huy Phuoc** - "The Art of Effective Teamwork"
+- **Viet Phat** - AI student at Swinburne University of Technology - "GraphRAG: Build GraphRAG Applications Using Amazon Bedrock and Amazon Neptune"
+- **Tran Trung Vinh** - System Administrator at Central Retail Group - "A Practical Career Journey from IT Helpdesk to Senior Sysadmin and the First Steps Toward Cloud and DevOps"
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Docker – A Containerization Technology
+- Compared **Virtualization vs. Containerization**, highlighting how traditional VMs are heavy and resource-intensive (CPU, RAM, disk) since each VM must run its own OS.
+- Introduced Docker as a way to package an application together with all required dependencies so it runs consistently everywhere ("Build once, run anywhere"), with much faster startup and lower resource usage than VMs.
+- Explained the core building blocks: **Dockerfile** (instructions for building image layers), **Docker Images** and **Docker Containers** (the actual running application).
+- Covered basic Docker CLI commands and real-world use cases in CI/CD pipelines, Microservices architecture and Cloud-native environments.
 
-- Long product release cycles â†’ Lost revenue/missed opportunities  
-- Inefficient operations â†’ Reduced productivity, higher costs  
-- Non-compliance with security regulations â†’ Security breaches, loss of reputation  
+#### Machine Learning-based Network Intrusion Detection System (NIDS) on AWS
+- Pointed out the limitation of traditional **AWS WAF**: being rule-based makes it hard to defend against new (zero-day) attacks or complex anomalous behavior.
+- Proposed a **NIDS + Machine Learning** approach: detecting intrusions by analyzing behavior patterns with ML so the system can proactively adapt to new threats.
+- Model training used the **CSE-CIC-IDS2018** dataset, going through preprocessing (data cleaning, balancing attack labels) and evaluating the model with the **LightGBM** algorithm.
+- The AWS architecture combined multiple services - VPC, EC2, ALB, AWS WAF, Lambda, Kinesis, CloudWatch - along with a real-time monitoring dashboard.
 
-#### Transitioning to modern application architecture â€“ Microservices
+#### Multiplayer in the Cloud: Connecting Godot Clients with AWS WebSockets
+- Compared network protocol choices: **UDP/ENet** (low latency, good for shooters/racing games), **HTTP Polling** (stateless, good for leaderboards/login) and **WebSocket** (continuous two-way connection, good for turn-based games/chat).
+- Architecture: a **Godot Client** connects through **API Gateway WebSocket**, routed to **Lambda** functions for game logic, with room/player state stored in **DynamoDB**.
+- On the client side (Godot), showed how to use the `WebSocketPeer` class in Godot 4 to open a connection, set up the game loop (`_process` and `poll()`), send JSON data and receive responses from the server.
+- Challenges & solutions: handling stale connections, optimizing the cost of DynamoDB scans, dealing with Lambda's stateless nature and a future direction of moving to **AWS GameLift** for heavier real-time games.
 
-Migrating to a modular system â€” each function is an **independent service** communicating via **events**, built on three core pillars:
+#### The Art of Effective Teamwork
+- Emphasized the idea that "Many hands make light work" to highlight how collaboration boosts productivity.
+- Presented **4 Golden Rules** for effective teamwork:
+  1. Clear & Shared Goals
+  2. Right Person, Right Place
+  3. Open Communication & Active Listening
+  4. Personal Accountability
+- Introduced common digital tools that support teamwork: **Trello, ClickUp, Google Workspace, Slack and Discord**.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### GraphRAG: Build GraphRAG Applications Using Amazon Bedrock and Amazon Neptune
+- Explained the concept and limitations of traditional **RAG**: it enriches an LLM with external knowledge at runtime for more accurate answers, but struggles with **multi-hop reasoning** or questions requiring a deep understanding of relationships between entities.
+- Introduced the power of **GraphRAG**: combining a **Knowledge Graph** to explicitly store entities (Nodes) and relationships (Edges), enabling graph traversal for complex multi-step reasoning.
+- Two implementation paths on AWS:
+  - **Fully Managed**: combining **Amazon Bedrock Knowledge Bases** (entity extraction, embeddings) with **Amazon Neptune Analytics** (storing and exploring graph relationships).
+  - **Custom Route**: using a custom pipeline with **LlamaIndex** for data preparation and **Amazon Neptune** for advanced Cypher queries.
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events â†’ arrange timeline â†’ identify actors â†’ define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 â†’ ECS â†’ Fargate â†’ Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+#### A Practical Career Journey from IT Helpdesk to Senior Sysadmin
+- Shared a real career story: starting from an **IT Helpdesk** role (without a degree from a top university) and growing into a **Senior Sysadmin** through self-study and a mindset focused on deeply understanding how systems work, rather than just providing surface-level technical support.
+- Described the day-to-day work of a Sysadmin: managing servers and networks, patching security issues, monitoring systems and hard-earned lessons (e.g., automate repetitive tasks, write thorough documentation, never test directly in Production).
+- Described the shift toward **Cloud & DevOps**: moving away from On-Premise infrastructure toward cloud infrastructure (AWS, elastic provisioning, pay-as-you-go), adopting **Infrastructure as Code (Terraform)** and embracing DevOps culture (CI/CD, Docker).
+- Career advice: focus on real projects when preparing for interviews; build depth in 1-2 core skills before spreading across too many topics; a real product portfolio is always more valuable than certificates alone.
 
 ### Key Takeaways
 
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing â€” follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Containerization fundamentals matter**: understanding Docker images/containers is foundational before working with any container orchestration service (ECS, EKS, etc.).
+- **Security needs to evolve beyond static rules**: combining traditional WAF rules with ML-based behavior analysis can catch threats that rule-based systems miss.
+- **Serverless can power real-time systems**, but stateless services like Lambda and per-request pricing models (DynamoDB) require careful architecture decisions around connection state and cost.
+- **Teamwork has concrete, repeatable principles** (clear goals, right people, open communication, accountability) - it isn't just "soft" or vague advice.
+- **GraphRAG extends what RAG can do** by adding explicit relationship reasoning, which is valuable for any system that needs multi-step, relationship-aware answers.
+- **Career growth in tech doesn't require a "perfect" starting point** - depth in 1-2 skills, real projects and a mindset of understanding "why," not just "how," matter more than where you started.
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Use Docker concepts to better understand how the EAM Workspace backend could eventually be containerized for more consistent deployment across environments.
+- Apply the **4 Golden Rules of Teamwork** directly to the EAM Workspace team project - especially "Right Person, Right Place," which mirrors how our team already split responsibilities (Person 1-5).
+- Borrow the Sysadmin's hard-earned lessons - "write full documentation" and "never test directly in production" - when preparing the AWS deployment notes and the final demo for our project.
+- Keep the GraphRAG/NIDS sessions in mind as inspiration for more advanced AWS architecture ideas for future personal projects, beyond what EAM Workspace currently needs.
 
 ### Event Experience
 
-Attending the **â€œGenAI-powered App-DB Modernizationâ€** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+This Community Day brought together a wide range of topics - from low-level container technology to AI-powered security, real-time multiplayer architecture, teamwork principles, GraphRAG and an honest career story. A few personal takeaways:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- The **Docker session** gave me a clearer mental model of why containers are lighter than VMs, which helped me better understand discussions in the team about deployment and environment consistency.
+- The **NIDS + ML talk** showed a concrete example of going beyond default AWS WAF rules, which connected well with the security-related risks discussed in our own project's risk assessment.
+- The **Godot + AWS WebSockets talk** was a fun look at how stateless serverless components (Lambda, DynamoDB) can still support a real-time, stateful experience like a multiplayer game, as long as you design around their limitations.
+- The **Teamwork talk** reinforced lessons I was already applying in the EAM Workspace project - particularly the importance of clear, shared goals and assigning the right person to the right part of the system.
+- The **career journey talk** from a Sysadmin was personally motivating: it reminded me that consistent self-study and curiosity about "how things really work" matter more than a perfect academic background.
 
 #### Some event photos
-*Add your event photos here*  
+![Image proof](/images/4-EventParticipated/Event02-01.png)
+![Image proof](/images/4-EventParticipated/Event02-02.png)
+![Image proof](/images/4-EventParticipated/Event02-03.png)
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, this event combined deep technical content (containers, ML security, serverless real-time systems, GraphRAG) with practical soft-skill and career guidance, giving me both new technical ideas and a clearer view of how to grow as a developer in the cloud space.

@@ -1,54 +1,36 @@
 ---
 title: "Week 4 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-05-11
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
+### Period: 11/05/2026 - 17/05/2026
 
 ### Week 4 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Build a solid understanding of AWS account governance (budgets) and access control (IAM).
+* Learn how to design and secure a private network on AWS using VPC.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Tasks carried out this week:
 
+* Set up a full set of AWS Budgets: Cost Budget, Usage Budget, Reserved Instance (RI) Budget and Savings Plans Budget.
+* Got familiar with AWS Identity and Access Management (IAM).
+* Practiced managing access with IAM: Users, Groups, Roles and Policies.
+* Became comfortable navigating the AWS Management Console.
+* Applied core AWS IAM security principles.
+* Practiced with Amazon Virtual Private Cloud (VPC) and set up an AWS Site-to-Site VPN.
+* Studied how to design, deploy and manage a private network environment on AWS Cloud.
+* Configured key network security settings and set up a secure connection between an on-premises environment and AWS.
+* Learned about Subnets, Route Tables, Internet Gateway and NAT Gateway.
+* Got familiar with Security Groups and Network Access Control Lists (NACLs).
+* Got familiar with VPC Flow Logs and Amazon CloudWatch.
 
 ### Week 4 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Set up a complete AWS Budgets monitoring system covering cost, usage, RI and Savings Plans.
+* Could create and manage IAM Users, Groups, Roles and Policies, applying the principle of least privilege.
+* Designed a basic VPC with public/private subnets, an Internet Gateway and a NAT Gateway.
+* Configured Security Groups and NACLs to control inbound/outbound traffic.
+* Successfully set up a Site-to-Site VPN connection and enabled VPC Flow Logs for network monitoring.

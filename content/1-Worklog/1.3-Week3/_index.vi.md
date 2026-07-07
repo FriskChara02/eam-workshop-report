@@ -1,56 +1,39 @@
 ---
-title: "Worklog Tuáº§n 3"
-date: 2024-01-01
-weight: 1
+title: "Worklog Tuần 3"
+date: 2026-05-04
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
+### Thời gian: 04/05/2026 - 10/05/2026
 
-### Má»¥c tiÃªu tuáº§n 3:
+### Mục tiêu tuần 3:
 
-* Káº¿t ná»‘i, lÃ m quen vá»›i cÃ¡c thÃ nh viÃªn trong First Cloud AI Journey.
-* Hiá»ƒu dá»‹ch vá»¥ AWS cÆ¡ báº£n, cÃ¡ch dÃ¹ng console & CLI.
+* Chính thức bắt đầu kỳ thực tập với team AWS và hiểu cấu trúc chương trình First Cloud AI Journey (FCAJ).
+* Xây dựng nền tảng tổng quan về Cloud Computing và các khái niệm cốt lõi của AWS trước khi đi sâu vào thực hành.
 
-### CÃ¡c cÃ´ng viá»‡c cáº§n triá»ƒn khai trong tuáº§n nÃ y:
-| Thá»© | CÃ´ng viá»‡c                                                                                                                                                                                   | NgÃ y báº¯t Ä‘áº§u | NgÃ y hoÃ n thÃ nh | Nguá»“n tÃ i liá»‡u                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - LÃ m quen vá»›i cÃ¡c thÃ nh viÃªn FCAJ <br> - Äá»c vÃ  lÆ°u Ã½ cÃ¡c ná»™i quy, quy Ä‘á»‹nh táº¡i Ä‘Æ¡n vá»‹ thá»±c táº­p                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - TÃ¬m hiá»ƒu AWS vÃ  cÃ¡c loáº¡i dá»‹ch vá»¥ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Táº¡o AWS Free Tier account <br> - TÃ¬m hiá»ƒu AWS Console & AWS CLI <br> - **Thá»±c hÃ nh:** <br>&emsp; + Táº¡o AWS account <br>&emsp; + CÃ i AWS CLI & cáº¥u hÃ¬nh <br> &emsp; + CÃ¡ch sá»­ dá»¥ng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - TÃ¬m hiá»ƒu EC2 cÆ¡ báº£n: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - CÃ¡c cÃ¡ch remote SSH vÃ o EC2 <br> - TÃ¬m hiá»ƒu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thá»±c hÃ nh:** <br>&emsp; + Táº¡o EC2 instance <br>&emsp; + Káº¿t ná»‘i SSH <br>&emsp; + Gáº¯n EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc đã thực hiện trong tuần:
 
+* Tham gia meeting online kickoff với các Anh Chị AWS.
+* Tìm hiểu tổng quan về AWS và các quy định của chương trình First Cloud AI Journey (FCAJ).
+* Nghiên cứu lộ trình học tổng thể trong suốt kỳ thực tập.
+* Tìm hiểu Workshop Template dùng cho báo cáo cuối kỳ.
+* Tìm hiểu về AWS Builder Center.
+* Tìm hiểu các khái niệm cốt lõi: Cloud Computing, AWS Global Infrastructure (Availability Zone, Region, Edge Locations), Management Console (CLI, SDK), Gen AI Application trên AWS (Kiro), Cost Optimization, AWS Support, và AWS Well-Architected Framework.
+* Thực hành vẽ kiến trúc AWS bằng draw.io.
+* Hoàn thành 5 tasks credit-earning trên AWS Skill Builder, bao gồm:
+  * Thiết lập billing alerts và budgets trên AWS.
+  * Khám phá AWS Console.
+  * Tạo và quản lý máy ảo trên AWS Cloud (EC2).
+  * Trải nghiệm AI/ML với foundation models.
+  * Xây dựng serverless web application bằng AWS Lambda.
+  * Thiết lập managed relational database (Amazon RDS).
 
-### Káº¿t quáº£ Ä‘áº¡t Ä‘Æ°á»£c tuáº§n 3:
+### Kết quả đạt được tuần 3:
 
-* Hiá»ƒu AWS lÃ  gÃ¬ vÃ  náº¯m Ä‘Æ°á»£c cÃ¡c nhÃ³m dá»‹ch vá»¥ cÆ¡ báº£n: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* ÄÃ£ táº¡o vÃ  cáº¥u hÃ¬nh AWS Free Tier account thÃ nh cÃ´ng.
-
-* LÃ m quen vá»›i AWS Management Console vÃ  biáº¿t cÃ¡ch tÃ¬m, truy cáº­p, sá»­ dá»¥ng dá»‹ch vá»¥ tá»« giao diá»‡n web.
-
-* CÃ i Ä‘áº·t vÃ  cáº¥u hÃ¬nh AWS CLI trÃªn mÃ¡y tÃ­nh bao gá»“m:
-  * Access Key
-  * Secret Key
-  * Region máº·c Ä‘á»‹nh
-  * ...
-
-* Sá»­ dá»¥ng AWS CLI Ä‘á»ƒ thá»±c hiá»‡n cÃ¡c thao tÃ¡c cÆ¡ báº£n nhÆ°:
-
-  * Kiá»ƒm tra thÃ´ng tin tÃ i khoáº£n & cáº¥u hÃ¬nh
-  * Láº¥y danh sÃ¡ch region
-  * Xem dá»‹ch vá»¥ EC2
-  * Táº¡o vÃ  quáº£n lÃ½ key pair
-  * Kiá»ƒm tra thÃ´ng tin dá»‹ch vá»¥ Ä‘ang cháº¡y
-  * ...
-
-* CÃ³ kháº£ nÄƒng káº¿t ná»‘i giá»¯a giao diá»‡n web vÃ  CLI Ä‘á»ƒ quáº£n lÃ½ tÃ i nguyÃªn AWS song song.
-* ...
-
-
+* Có cái nhìn tổng quan rõ ràng về cách AWS tổ chức hạ tầng (Region, AZ, Edge Locations) và mối liên hệ giữa Management Console, CLI và SDK.
+* Hiểu được AWS Well-Architected Framework và các nguyên tắc cơ bản về tối ưu chi phí.
+* Có thể đọc và vẽ sơ đồ kiến trúc AWS đơn giản bằng draw.io.
+* Thực hành tạo EC2 instance, thử nghiệm serverless app với Lambda, và thiết lập database RDS lần đầu tiên.
+* Thiết lập billing alerts/budgets để theo dõi chi phí tài khoản AWS ngay từ đầu kỳ thực tập.

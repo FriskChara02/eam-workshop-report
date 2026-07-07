@@ -1,122 +1,82 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-05-30
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
+# Bài thu hoạch "Community Sharing Day"
 
-# BÃ i thu hoáº¡ch â€œGenAI-powered App-DB Modernization workshopâ€
+### Mục đích của sự kiện
 
-### Má»¥c ÄÃ­ch Cá»§a Sá»± Kiá»‡n
+- Giúp sinh viên và thực tập sinh nâng cao kỹ năng AWS thông qua hình thức học gamified (Cloud Quest).
+- Chia sẻ trải nghiệm hackathon thực tế, kể cả khía cạnh vất vả (và mệt mỏi) khi xây dựng sản phẩm dưới áp lực thời gian.
+- Rèn luyện kỹ năng mềm như sự tự tin, giao tiếp và vượt qua sự trì hoãn.
+- Chia sẻ một chủ đề nhẹ nhàng, mang tính giải trí/văn hóa để cân bằng với các phần kỹ thuật.
+- Trao đổi về những rủi ro vận hành/DevOps ẩn sau một dự án trông có vẻ ổn trên bề mặt.
 
-- Chia sáº» best practices trong thiáº¿t káº¿ á»©ng dá»¥ng hiá»‡n Ä‘áº¡i
-- Giá»›i thiá»‡u phÆ°Æ¡ng phÃ¡p DDD vÃ  event-driven architecture
-- HÆ°á»›ng dáº«n lá»±a chá»n compute services phÃ¹ há»£p
-- Giá»›i thiá»‡u cÃ´ng cá»¥ AI há»— trá»£ development lifecycle
+### Danh sách diễn giả
 
-### Danh SÃ¡ch Diá»…n Giáº£
+- **Huynh Thai Linh** - "Level Up Your AWS Skills with Cloud Quest and Floci"
+- **Nhóm The Ballers** (Huynh An Khuong, Mai Quoc Anh, Nguyen Tran Minh Quan) - Chia sẻ hậu trường hackathon
+- **Nguyen Thi Quynh Nhu** - "Why We Always Need Confidence"
+- **Nghia Tran** - "Tử Vi Đại Việt" (chủ đề về tử vi/chiêm tinh)
+- **Tran Minh Quan** - "The Hidden Iceberg of a Project: DevOps Before Disaster"
+- **Khac Uy Pham** - "The Iceberg of Procrastination"
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+### Nội dung nổi bật
 
-### Ná»™i Dung Ná»•i Báº­t
+#### Level Up Your AWS Skills with Cloud Quest and Floci
+- Giới thiệu **AWS Cloud Quest** như một cách học gamified để thực hành kỹ năng AWS thực tế (compute, storage, database, security) thay vì chỉ đọc tài liệu.
+- Khuyến khích sử dụng các nền tảng/công cụ cộng đồng (Floci) để theo dõi tiến độ học và duy trì động lực.
 
-#### ÄÆ°a ra cÃ¡c áº£nh hÆ°á»Ÿng tiÃªu cá»±c cá»§a kiáº¿n trÃºc á»©ng dá»¥ng cÅ©
+#### Hậu trường Hackathon - "The Ballers"
+- Một bài chia sẻ thật và hài hước về trải nghiệm hackathon: "tons of fun and bug fixes and back pains and sleep deprivation" (rất nhiều niềm vui, fix bug, đau lưng và thiếu ngủ).
+- Nêu bật chi phí thực sự của việc xây dựng sản phẩm nhanh: những phiên debug dài, đêm khuya và mệt mỏi thể chất - song song với sự hào hứng khi sản phẩm chạy được.
 
-- Thá»i gian release sáº£n pháº©m lÃ¢u â†’ Máº¥t doanh thu/bá» lá»¡ cÆ¡ há»™i
-- Hoáº¡t Ä‘á»™ng kÃ©m hiá»‡u quáº£ â†’ Máº¥t nÄƒng suáº¥t, tá»‘n kÃ©m chi phÃ­
-- KhÃ´ng tuÃ¢n thá»§ cÃ¡c quy Ä‘á»‹nh vá» báº£o máº­t â†’ Máº¥t an ninh, uy tÃ­n
+#### Why We Always Need Confidence
+- Sự tự tin được trình bày như một yếu tố "bắt buộc phải có", không phải "có thì tốt", cho sự nghiệp, đời sống sinh viên và các tương tác hằng ngày.
+- Trao đổi về việc thiếu tự tin có thể khiến người ta e ngại phát biểu, ứng tuyển cơ hội, hoặc trình bày sản phẩm của mình.
 
-#### Chuyá»ƒn Ä‘á»•i sang kiáº¿n trÃºc á»©ng dá»¥ng má»›i - Microservice Architecture
+#### Tử Vi Đại Việt - Giải mã vận mệnh
+- Một phần nội dung nhẹ nhàng, mang tính văn hóa về tử vi, tìm hiểu cách mọi người liên hệ tính cách và các sự kiện trong đời với các khái niệm chòm sao/con giáp.
+- Đóng vai trò như một phần giải trí, giúp ngày sự kiện cân bằng hơn giữa các nội dung kỹ thuật và hướng nghiệp.
 
-Chuyá»ƒn Ä‘á»•i thÃ nh há»‡ thá»‘ng modular â€“ tá»«ng chá»©c nÄƒng lÃ  má»™t **dá»‹ch vá»¥ Ä‘á»™c láº­p** giao tiáº¿p vá»›i nhau qua **sá»± kiá»‡n** vá»›i 3 trá»¥ cá»™t cá»‘t lÃµi:
+#### The Hidden Iceberg of a Project: DevOps Before Disaster
+- Sử dụng ẩn dụ "tảng băng": các triệu chứng nhìn thấy trên mặt nước (trễ deadline, bug ở production, deploy lỗi, khách hàng phàn nàn, team burnout) thường xuất phát từ những vấn đề ẩn sâu hơn (quy trình kém, thiếu tự động hóa, giám sát yếu).
+- Lập luận rằng chỉ xử lý các triệu chứng bên ngoài mà không sửa các thực hành DevOps bên dưới sẽ khiến vấn đề lặp lại.
 
-- **Queue Management**: Xá»­ lÃ½ tÃ¡c vá»¥ báº¥t Ä‘á»“ng bá»™
-- **Caching Strategy:** Tá»‘i Æ°u performance
-- **Message Handling:** Giao tiáº¿p linh hoáº¡t giá»¯a services
+#### The Iceberg of Procrastination
+- Diễn giải lại sự trì hoãn không đơn giản là "lười biếng", mà là phần nổi của tảng băng mà nguyên nhân thực sự thường là **sợ hãi** - sợ thất bại, sợ bị đánh giá, hoặc sợ mình không đủ tốt.
+- Khuyến khích nhận diện đúng nỗi sợ bên dưới thay vì chỉ cố "ép buộc bản thân kỷ luật".
 
-#### Domain-Driven Design (DDD)
+### Những gì học được
 
-- **PhÆ°Æ¡ng phÃ¡p 4 bÆ°á»›c**: XÃ¡c Ä‘á»‹nh domain events â†’ sáº¯p xáº¿p timeline â†’ identify actors â†’ xÃ¡c Ä‘á»‹nh bounded contexts
-- **Case study bookstore**: Minh há»a cÃ¡ch Ã¡p dá»¥ng DDD thá»±c táº¿
-- **Context mapping**: 7 patterns tÃ­ch há»£p bounded contexts
+- **Thực hành tốt hơn lý thuyết**: các nền tảng gamified như AWS Cloud Quest giúp việc học kỹ thuật thú vị và dễ nhớ hơn so với đọc tài liệu thông thường.
+- **Hackathon có giá trị chính vì nó "bừa bộn"** - bug, mệt mỏi và áp lực deadline là một phần giúp xây dựng kỹ năng giải quyết vấn đề thực sự.
+- **Kỹ năng mềm quan trọng không kém kỹ năng kỹ thuật**: sự tự tin và khả năng quản lý sự trì hoãn/nỗi sợ ảnh hưởng trực tiếp đến việc áp dụng và chia sẻ kiến thức kỹ thuật.
+- **Triệu chứng khác với nguyên nhân gốc**: trong cả DevOps và năng suất cá nhân, những gì nhìn thấy (bug, burnout, trì hoãn) hiếm khi là vấn đề thực sự - vấn đề thực sự thường ẩn bên dưới.
 
-#### Event-Driven Architecture
+### Ứng dụng vào công việc
 
-- **3 patterns tÃ­ch há»£p**: Publish/Subscribe, Point-to-point, Streaming
-- **Lá»£i Ã­ch**: Loose coupling, scalability, resilience
-- **So sÃ¡nh sync vs async**: Hiá»ƒu rÃµ trade-offs (sá»± Ä‘Ã¡nh Ä‘á»•i)
+- Thử dùng **AWS Cloud Quest** như một cách củng cố các kiến thức AWS đã học trong chương trình FCAJ theo hướng thực hành, gamified hơn.
+- Khi đối mặt với deadline gấp (như giai đoạn chuẩn bị demo cho EAM Workspace), nên dự đoán sẽ có những vấn đề kiểu "hackathon" (bug, merge muộn) và chuẩn bị thời gian dự phòng thay vì bị bất ngờ.
+- Áp dụng tư duy "tảng băng" vào dự án nhóm: khi QA phát hiện bug lặp lại, tìm nguyên nhân quy trình bên dưới (ví dụ: thiếu một nguồn seed data chung, thói quen merge không nhất quán) thay vì chỉ vá lỗi từng lần.
+- Vận dụng các bài học về sự tự tin và trì hoãn khi chuẩn bị cho buổi báo cáo cuối kỳ: xác định cụ thể điều gì khiến mình lo lắng khi trình bày, và chuẩn bị đối phó với nỗi sợ cụ thể đó thay vì chỉ nghe lời khuyên chung "cứ tự tin lên".
 
-#### Compute Evolution
+### Trải nghiệm trong sự kiện
 
-- **Shared Responsibility Model**: Tá»« EC2 â†’ ECS â†’ Fargate â†’ Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lá»±a chá»n phÃ¹ há»£p
+Tham gia Community Sharing Day là một sự kết hợp thú vị giữa nội dung kỹ thuật và phát triển bản thân. Một số điều mình rút ra:
 
-#### Amazon Q Developer
+- Phần **Cloud Quest** cho mình một cách thực tế hơn để củng cố những gì đang học trong chương trình FCAJ - học qua gamified dễ nhớ hơn là chỉ đọc tài liệu.
+- Phần chia sẻ hậu trường hackathon của **"The Ballers"** vừa hài hước vừa dễ đồng cảm; nó nhắc mình rằng sự mệt mỏi và bug xảy ra trong những tuần "crunch" của dự án EAM Workspace là điều bình thường khi xây dựng sản phẩm thật, không phải dấu hiệu có gì sai.
+- Phần **DevOps iceberg** giúp mình có cách giải thích rõ ràng hơn, cho bản thân và đồng đội, vì sao một số bug cứ lặp lại trong dự án dù đã fix nhanh - nguyên nhân thường là lỗ hổng quy trình, không phải một lỗi đơn lẻ.
+- Phần **procrastination iceberg** rất hữu ích cá nhân, giúp mình nhận ra khi nào mình trì hoãn vì thực sự sợ làm sai, thay vì chỉ "lười", và điều đó thay đổi cách mình xử lý vấn đề.
+- Phần nhẹ nhàng về **tử vi** và phần **sự tự tin** mang lại sự đa dạng tốt, giúp cả ngày sự kiện cân bằng hơn chứ không chỉ thuần kỹ thuật.
 
-- **SDLC automation**: Tá»« planning Ä‘áº¿n maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+#### Một số hình ảnh khi tham gia sự kiện
+![Hình ảnh chứng minh](/images/4-EventParticipated/Event01-01.JPG)
+![Hình ảnh chứng minh](/images/4-EventParticipated/Event01-02.JPG)
 
-### Nhá»¯ng GÃ¬ Há»c ÄÆ°á»£c
-
-#### TÆ° Duy Thiáº¿t Káº¿
-
-- **Business-first approach**: LuÃ´n báº¯t Ä‘áº§u tá»« business domain, khÃ´ng pháº£i technology
-- **Ubiquitous language**: Importance cá»§a common vocabulary giá»¯a business vÃ  tech teams
-- **Bounded contexts**: CÃ¡ch identify vÃ  manage complexity trong large systems
-
-#### Kiáº¿n TrÃºc Ká»¹ Thuáº­t
-
-- **Event storming technique**: PhÆ°Æ¡ng phÃ¡p thá»±c táº¿ Ä‘á»ƒ mÃ´ hÃ¬nh hÃ³a quy trÃ¬nh kinh doanh
-- Sá»­ dá»¥ng **Event-driven communication** thay vÃ¬ synchronous calls
-- **Integration patterns**: Hiá»ƒu khi nÃ o dÃ¹ng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chá»n tá»« VM â†’ containers â†’ serverless
-
-#### Chiáº¿n LÆ°á»£c Hiá»‡n Äáº¡i HÃ³a
-
-- **Phased approach**: KhÃ´ng rush, pháº£i cÃ³ roadmap rÃµ rÃ ng
-- **7Rs framework**: Nhiá»u con Ä‘Æ°á»ng khÃ¡c nhau tÃ¹y thuá»™c vÃ o Ä‘áº·c Ä‘iá»ƒm cá»§a má»—i á»©ng dá»¥ng
-- **ROI measurement**: Cost reduction + business agility
-
-### á»¨ng Dá»¥ng VÃ o CÃ´ng Viá»‡c
-
-- **Ãp dá»¥ng DDD** cho project hiá»‡n táº¡i: Event storming sessions vá»›i business team
-- **Refactor microservices**: Sá»­ dá»¥ng bounded contexts Ä‘á»ƒ identify service boundaries
-- **Implement event-driven patterns**: Thay tháº¿ má»™t sá»‘ sync calls báº±ng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho má»™t sá»‘ use cases phÃ¹ há»£p
-- **Try Amazon Q Developer**: Integrate vÃ o development workflow Ä‘á»ƒ boost productivity
-
-### Tráº£i nghiá»‡m trong event
-
-Tham gia workshop **â€œGenAI-powered App-DB Modernizationâ€** lÃ  má»™t tráº£i nghiá»‡m ráº¥t bá»• Ã­ch, giÃºp tÃ´i cÃ³ cÃ¡i nhÃ¬n toÃ n diá»‡n vá» cÃ¡ch hiá»‡n Ä‘áº¡i hÃ³a á»©ng dá»¥ng vÃ  cÆ¡ sá»Ÿ dá»¯ liá»‡u báº±ng cÃ¡c phÆ°Æ¡ng phÃ¡p vÃ  cÃ´ng cá»¥ hiá»‡n Ä‘áº¡i. Má»™t sá»‘ tráº£i nghiá»‡m ná»•i báº­t:
-
-#### Há»c há»i tá»« cÃ¡c diá»…n giáº£ cÃ³ chuyÃªn mÃ´n cao
-- CÃ¡c diá»…n giáº£ Ä‘áº¿n tá»« AWS vÃ  cÃ¡c tá»• chá»©c cÃ´ng nghá»‡ lá»›n Ä‘Ã£ chia sáº» **best practices** trong thiáº¿t káº¿ á»©ng dá»¥ng hiá»‡n Ä‘áº¡i.
-- Qua cÃ¡c case study thá»±c táº¿, tÃ´i hiá»ƒu rÃµ hÆ¡n cÃ¡ch Ã¡p dá»¥ng **Domain-Driven Design (DDD)** vÃ  **Event-Driven Architecture** vÃ o cÃ¡c project lá»›n.
-
-#### Tráº£i nghiá»‡m ká»¹ thuáº­t thá»±c táº¿
-- Tham gia cÃ¡c phiÃªn trÃ¬nh bÃ y vá» **event storming** giÃºp tÃ´i hÃ¬nh dung cÃ¡ch **mÃ´ hÃ¬nh hÃ³a quy trÃ¬nh kinh doanh** thÃ nh cÃ¡c domain events.
-- Há»c cÃ¡ch **phÃ¢n tÃ¡ch microservices** vÃ  xÃ¡c Ä‘á»‹nh **bounded contexts** Ä‘á»ƒ quáº£n lÃ½ sá»± phá»©c táº¡p cá»§a há»‡ thá»‘ng lá»›n.
-- Hiá»ƒu rÃµ trade-offs giá»¯a **synchronous vÃ  asynchronous communication** cÅ©ng nhÆ° cÃ¡c pattern tÃ­ch há»£p nhÆ° **pub/sub, point-to-point, streaming**.
-
-#### á»¨ng dá»¥ng cÃ´ng cá»¥ hiá»‡n Ä‘áº¡i
-- Trá»±c tiáº¿p tÃ¬m hiá»ƒu vá» **Amazon Q Developer**, cÃ´ng cá»¥ AI há»— trá»£ SDLC tá»« láº­p káº¿ hoáº¡ch Ä‘áº¿n maintenance.
-- Há»c cÃ¡ch **tá»± Ä‘á»™ng hÃ³a code transformation** vÃ  pilot serverless vá»›i **AWS Lambda**, tá»« Ä‘Ã³ nÃ¢ng cao nÄƒng suáº¥t phÃ¡t triá»ƒn.
-
-#### Káº¿t ná»‘i vÃ  trao Ä‘á»•i
-- Workshop táº¡o cÆ¡ há»™i trao Ä‘á»•i trá»±c tiáº¿p vá»›i cÃ¡c chuyÃªn gia, Ä‘á»“ng nghiá»‡p vÃ  team business, giÃºp **nÃ¢ng cao ngÃ´n ngá»¯ chung (ubiquitous language)** giá»¯a business vÃ  tech.
-- Qua cÃ¡c vÃ­ dá»¥ thá»±c táº¿, tÃ´i nháº­n ra táº§m quan trá»ng cá»§a **business-first approach**, luÃ´n báº¯t Ä‘áº§u tá»« nhu cáº§u kinh doanh thay vÃ¬ chá»‰ táº­p trung vÃ o cÃ´ng nghá»‡.
-
-#### BÃ i há»c rÃºt ra
-- Viá»‡c Ã¡p dá»¥ng DDD vÃ  event-driven patterns giÃºp giáº£m **coupling**, tÄƒng **scalability** vÃ  **resilience** cho há»‡ thá»‘ng.
-- Chiáº¿n lÆ°á»£c hiá»‡n Ä‘áº¡i hÃ³a cáº§n **phased approach** vÃ  Ä‘o lÆ°á»ng **ROI**, khÃ´ng nÃªn vá»™i vÃ ng chuyá»ƒn Ä‘á»•i toÃ n bá»™ há»‡ thá»‘ng.
-- CÃ¡c cÃ´ng cá»¥ AI nhÆ° Amazon Q Developer cÃ³ thá»ƒ **boost productivity** náº¿u Ä‘Æ°á»£c tÃ­ch há»£p vÃ o workflow phÃ¡t triá»ƒn hiá»‡n táº¡i.
-
-#### Má»™t sá»‘ hÃ¬nh áº£nh khi tham gia sá»± kiá»‡n
-* ThÃªm cÃ¡c hÃ¬nh áº£nh cá»§a cÃ¡c báº¡n táº¡i Ä‘Ã¢y
-> Tá»•ng thá»ƒ, sá»± kiá»‡n khÃ´ng chá»‰ cung cáº¥p kiáº¿n thá»©c ká»¹ thuáº­t mÃ  cÃ²n giÃºp tÃ´i thay Ä‘á»•i cÃ¡ch tÆ° duy vá» thiáº¿t káº¿ á»©ng dá»¥ng, hiá»‡n Ä‘áº¡i hÃ³a há»‡ thá»‘ng vÃ  phá»‘i há»£p hiá»‡u quáº£ hÆ¡n giá»¯a cÃ¡c team.
+> Tổng thể, sự kiện này kết hợp cảm hứng kỹ thuật (Cloud Quest, tư duy DevOps) với phát triển bản thân (tự tin, trì hoãn) và một góc nhìn vui vẻ, đời thường (câu chuyện hackathon, chủ đề tử vi) - đây là một trong những sự kiện toàn diện nhất mình tham gia trong kỳ thực tập.

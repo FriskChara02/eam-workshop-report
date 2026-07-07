@@ -1,123 +1,82 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-05-30
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-
-# Summary Report: â€œGenAI-powered App-DB Modernization workshopâ€
+# Summary Report: "Community Sharing Day"
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Help students and interns level up their AWS skills through gamified learning (Cloud Quest).
+- Share real hackathon experiences, including the practical (and exhausting) side of building something under time pressure.
+- Build soft skills such as confidence, communication and overcoming procrastination.
+- Share a lighter, cultural/entertainment topic to balance out the technical sessions.
+- Discuss the operational/DevOps risks hiding behind a project that looks fine on the surface.
 
 ### Speakers
 
-- **Jignesh Shah** â€“ Director, Open Source Databases
-- **Erica Liu** â€“ Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** â€“ Assc. Specialist SA, Serverless Amazon Web Services
+- **Huynh Thai Linh** - "Level Up Your AWS Skills with Cloud Quest and Floci"
+- **The Ballers team** (Huynh An Khuong, Mai Quoc Anh, Nguyen Tran Minh Quan) - Hackathon retrospective
+- **Nguyen Thi Quynh Nhu** - "Why We Always Need Confidence"
+- **Nghia Tran** - "Tử Vi Đại Việt" (Vietnamese astrology / horoscope topic)
+- **Tran Minh Quan** - "The Hidden Iceberg of a Project: DevOps Before Disaster"
+- **Khac Uy Pham** - "The Iceberg of Procrastination"
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Level Up Your AWS Skills with Cloud Quest and Floci
+- Introduced **AWS Cloud Quest** as a gamified way to practice real AWS skills (compute, storage, databases, security) instead of just reading documentation.
+- Encouraged using community tools/platforms (Floci) to track learning progress and stay motivated.
 
-- Long product release cycles â†’ Lost revenue/missed opportunities  
-- Inefficient operations â†’ Reduced productivity, higher costs  
-- Non-compliance with security regulations â†’ Security breaches, loss of reputation  
+#### Hackathon Retrospective - "The Ballers"
+- A candid, humorous recap of a hackathon experience: "tons of fun and bug fixes and back pains and sleep deprivation."
+- Highlighted the real cost of building something fast: long debugging sessions, late nights and physical fatigue - alongside the excitement of shipping something working.
 
-#### Transitioning to modern application architecture â€“ Microservices
+#### Why We Always Need Confidence
+- Confidence was presented as a "must-have," not a "nice-to-have," for career growth, campus life and everyday interactions.
+- Discussed how lack of confidence can hold people back from speaking up, applying for opportunities, or presenting their work.
 
-Migrating to a modular system â€” each function is an **independent service** communicating via **events**, built on three core pillars:
+#### Tử Vi Đại Việt - Decoding Destiny
+- A lighter, cultural session on Vietnamese astrology, exploring how people relate personality traits and life events to star signs/zodiac concepts.
+- Served as an entertaining break between the more technical and career-focused sessions.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### The Hidden Iceberg of a Project: DevOps Before Disaster
+- Used the "iceberg" metaphor: visible symptoms above the surface (missed deadlines, production bugs, failed deployments, customer complaints, team burnout) are usually caused by deeper, hidden problems below the surface (poor processes, lack of automation, weak monitoring).
+- Argued that addressing only the visible symptoms without fixing the underlying DevOps practices leads to the same issues recurring.
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events â†’ arrange timeline â†’ identify actors â†’ define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 â†’ ECS â†’ Fargate â†’ Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+#### The Iceberg of Procrastination
+- Reframed procrastination not simply as "laziness," but as the visible tip of an iceberg whose real causes are often **fear** - fear of failure, fear of judgment, or fear of not being good enough.
+- Encouraged identifying the real underlying fear instead of just trying to "force discipline."
 
 ### Key Takeaways
 
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing â€” follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Practice beats theory**: gamified platforms like AWS Cloud Quest make technical learning more engaging and memorable than passive reading.
+- **Hackathons are valuable precisely because they are messy** - the bugs, the exhaustion and the deadline pressure are part of what builds real problem-solving skills.
+- **Soft skills matter as much as technical skills**: confidence and the ability to manage procrastination/fear directly affect how well technical knowledge gets applied and shared.
+- **Symptoms vs. root causes**: in both DevOps and personal productivity, what's visible (bugs, burnout, procrastination) is rarely the real problem - the real problem is usually hidden underneath.
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Try **AWS Cloud Quest** as a way to reinforce AWS concepts learned during the internship in a more hands-on, gamified format.
+- When facing a tight deadline (like the team's EAM Workspace demo prep), expect some "hackathon-style" pain (bugs, late merges) and plan buffer time for it rather than being surprised by it.
+- Apply the "iceberg" mindset to the team project: when QA finds recurring bugs, look for the underlying process issue (e.g., lack of a shared seed-data source, inconsistent merge habits) instead of just patching the symptom each time.
+- Use the confidence and procrastination insights when preparing for the final presentation: focus on identifying what specifically feels intimidating about presenting and prepare against that specific fear rather than generic "just be confident" advice.
 
 ### Event Experience
 
-Attending the **â€œGenAI-powered App-DB Modernizationâ€** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending this Community Sharing Day was a refreshing mix of technical and personal-growth content. Some highlights of my experience:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- The **Cloud Quest** session gave me a more practical way to think about reinforcing what I was already learning through the FCAJ program - gamified practice felt more memorable than just reading documentation.
+- The **hackathon retrospective** from "The Ballers" was both funny and relatable; it reminded me that the exhaustion and bugs that come with the EAM Workspace project crunch weeks are a normal part of building something real, not a sign that something is going wrong.
+- The **DevOps iceberg** talk gave me a clearer way to explain, to myself and to teammates, why some bugs kept resurfacing in our project even after a quick fix - the real cause was usually a process gap, not a one-off mistake.
+- The **procrastination iceberg** talk was personally useful, helping me notice when I was putting off a task out of actual fear of getting it wrong, rather than just "being lazy," which changed how I approached fixing it.
+- The lighter session on **Vietnamese astrology** and the **confidence** talk added good variety and made the day feel balanced rather than purely technical.
 
 #### Some event photos
-*Add your event photos here*  
+![Image proof](/images/4-EventParticipated/Event01-01.JPG)
+![Image proof](/images/4-EventParticipated/Event01-02.JPG)
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, this event combined technical inspiration (Cloud Quest, DevOps thinking) with personal growth (confidence, procrastination) and a fun, human side (the hackathon story, the astrology talk) - making it one of the more well-rounded events I attended during the internship.

@@ -1,37 +1,36 @@
 ---
-title: "Tá»± Ä‘Ã¡nh giÃ¡"
-date: 2024-01-01
+title: "Tự đánh giá"
+date: 2026-06-15
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
+Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam (First Cloud AI Journey)** từ **04/05/2026** đến **10/07/2026**, mình đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.
 
-Trong suá»‘t thá»i gian thá»±c táº­p táº¡i **[TÃªn cÃ´ng ty/tá»• chá»©c]** tá»« **[ngÃ y báº¯t Ä‘áº§u]** Ä‘áº¿n **[ngÃ y káº¿t thÃºc]**, tÃ´i Ä‘Ã£ cÃ³ cÆ¡ há»™i há»c há»i, rÃ¨n luyá»‡n vÃ  Ã¡p dá»¥ng kiáº¿n thá»©c Ä‘Ã£ Ä‘Æ°á»£c trang bá»‹ táº¡i trÆ°á»ng vÃ o mÃ´i trÆ°á»ng lÃ m viá»‡c thá»±c táº¿.  
-TÃ´i Ä‘Ã£ tham gia **[mÃ´ táº£ ngáº¯n gá»n dá»± Ã¡n hoáº·c cÃ´ng viá»‡c chÃ­nh]**, qua Ä‘Ã³ cáº£i thiá»‡n ká»¹ nÄƒng **[liá»‡t kÃª ká»¹ nÄƒng: láº­p trÃ¬nh, phÃ¢n tÃ­ch, viáº¿t bÃ¡o cÃ¡o, giao tiáº¿pâ€¦]**.  
+Mình đã tham gia dự án nhóm **EAM Workspace** với vai trò **Frontend nhân viên, QA, Seed Data và Demo**, xây dựng portal phía nhân viên, chuẩn bị test case thủ công, tổ chức seed data và giúp dự án sẵn sàng để demo - đồng thời hoàn thành chương trình học AWS của First Cloud AI Journey (EC2, IAM, VPC, S3, RDS, CloudFront, Auto Scaling,...). Qua đó, mình đã cải thiện kỹ năng về **phát triển frontend (React), kiểm thử thủ công (QA), thiết kế seed data cho database, localization (Việt/Anh), làm việc với Git theo nhóm và các dịch vụ AWS cốt lõi**.
 
-Vá» tÃ¡c phong, tÃ´i luÃ´n cá»‘ gáº¯ng hoÃ n thÃ nh tá»‘t nhiá»‡m vá»¥, tuÃ¢n thá»§ ná»™i quy, vÃ  tÃ­ch cá»±c trao Ä‘á»•i vá»›i Ä‘á»“ng nghiá»‡p Ä‘á»ƒ nÃ¢ng cao hiá»‡u quáº£ cÃ´ng viá»‡c.
+Về tác phong, mình luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
 
-Äá»ƒ pháº£n Ã¡nh má»™t cÃ¡ch khÃ¡ch quan quÃ¡ trÃ¬nh thá»±c táº­p, tÃ´i xin tá»± Ä‘Ã¡nh giÃ¡ báº£n thÃ¢n dá»±a trÃªn cÃ¡c tiÃªu chÃ­ dÆ°á»›i Ä‘Ã¢y:
+Để phản ánh một cách khách quan quá trình thực tập, mình xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
 
-
-| STT | TiÃªu chÃ­                            | MÃ´ táº£                                                                                            | Tá»‘t | KhÃ¡ | Trung bÃ¬nh |
+| STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1   | **Kiáº¿n thá»©c vÃ  ká»¹ nÄƒng chuyÃªn mÃ´n** | Hiá»ƒu biáº¿t vá» ngÃ nh, Ã¡p dá»¥ng kiáº¿n thá»©c vÃ o thá»±c táº¿, ká»¹ nÄƒng sá»­ dá»¥ng cÃ´ng cá»¥, cháº¥t lÆ°á»£ng cÃ´ng viá»‡c | âœ…   | â˜   | â˜          |
-| 2   | **Kháº£ nÄƒng há»c há»i**                | Tiáº¿p thu kiáº¿n thá»©c má»›i, há»c há»i nhanh                                                            | â˜   | âœ…   | â˜          |
-| 3   | **Chá»§ Ä‘á»™ng**                        | Tá»± tÃ¬m hiá»ƒu, nháº­n nhiá»‡m vá»¥ mÃ  khÃ´ng chá» chá»‰ dáº«n                                                  | âœ…   | â˜   | â˜          |
-| 4   | **Tinh tháº§n trÃ¡ch nhiá»‡m**           | HoÃ n thÃ nh cÃ´ng viá»‡c Ä‘Ãºng háº¡n, Ä‘áº£m báº£o cháº¥t lÆ°á»£ng                                                | âœ…   | â˜   | â˜          |
-| 5   | **Ká»· luáº­t**                         | TuÃ¢n thá»§ giá» giáº¥c, ná»™i quy, quy trÃ¬nh lÃ m viá»‡c                                                   | â˜   | â˜   | âœ…          |
-| 6   | **TÃ­nh cáº§u tiáº¿n**                   | Sáºµn sÃ ng nháº­n feedback vÃ  cáº£i thiá»‡n báº£n thÃ¢n                                                     | â˜   | âœ…   | â˜          |
-| 7   | **Giao tiáº¿p**                       | TrÃ¬nh bÃ y Ã½ tÆ°á»Ÿng, bÃ¡o cÃ¡o cÃ´ng viá»‡c rÃµ rÃ ng                                                     | â˜   | âœ…   | â˜          |
-| 8   | **Há»£p tÃ¡c nhÃ³m**                    | LÃ m viá»‡c hiá»‡u quáº£ vá»›i Ä‘á»“ng nghiá»‡p, tham gia nhÃ³m                                                 | âœ…   | â˜   | â˜          |
-| 9   | **á»¨ng xá»­ chuyÃªn nghiá»‡p**            | TÃ´n trá»ng Ä‘á»“ng nghiá»‡p, Ä‘á»‘i tÃ¡c, mÃ´i trÆ°á»ng lÃ m viá»‡c                                              | âœ…   | â˜   | â˜          |
-| 10  | **TÆ° duy giáº£i quyáº¿t váº¥n Ä‘á»**        | Nháº­n diá»‡n váº¥n Ä‘á», Ä‘á» xuáº¥t giáº£i phÃ¡p, sÃ¡ng táº¡o                                                    | â˜   | âœ…   | â˜          |
-| 11  | **ÄÃ³ng gÃ³p vÃ o dá»± Ã¡n/tá»• chá»©c**      | Hiá»‡u quáº£ cÃ´ng viá»‡c, sÃ¡ng kiáº¿n cáº£i tiáº¿n, ghi nháº­n tá»« team                                         | âœ…   | â˜   | â˜          |
-| 12  | **Tá»•ng thá»ƒ**                        | ÄÃ¡nh giÃ¡ chung vá» toÃ n bá»™ quÃ¡ trÃ¬nh thá»±c táº­p                                                     | âœ…   | â˜   | â˜          |
+| 1   | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ☑   | ☐   | ☐          |
+| 2   | **Khả năng học hỏi**                | Tiếp thu kiến thức mới, học hỏi nhanh                                                            | ☐   | ☑   | ☐          |
+| 3   | **Chủ động**                        | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn                                                  | ☑   | ☐   | ☐          |
+| 4   | **Tinh thần trách nhiệm**           | Hoàn thành công việc đúng hạn, đảm bảo chất lượng                                                | ☑   | ☐   | ☐          |
+| 5   | **Kỷ luật**                         | Tuân thủ giờ giấc, nội quy, quy trình làm việc                                                   | ☑   | ☐   | ☐          |
+| 6   | **Tính cầu tiến**                   | Sẵn sàng nhận feedback và cải thiện bản thân                                                     | ☐   | ☑   | ☐          |
+| 7   | **Giao tiếp**                       | Trình bày ý tưởng, báo cáo công việc rõ ràng                                                     | ☐   | ☑   | ☐          |
+| 8   | **Hợp tác nhóm**                    | Làm việc hiệu quả với đồng nghiệp, tham gia nhóm                                                 | ☑   | ☐   | ☐          |
+| 9   | **Ứng xử chuyên nghiệp**            | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc                                              | ☑   | ☐   | ☐          |
+| 10  | **Tư duy giải quyết vấn đề**        | Nhận diện vấn đề, đề xuất giải pháp, sáng tạo                                                    | ☐   | ☑   | ☐          |
+| 11  | **Đóng góp vào dự án/tổ chức**      | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team                                         | ☑   | ☐   | ☐          |
+| 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ☑   | ☐   | ☐          |
 
-### Cáº§n cáº£i thiá»‡n
+### Cần cải thiện
 
-* NÃ¢ng cao tÃ­nh ká»¹ luáº­t, cháº¥p hÃ nh nghiÃªm chá»‰nh ná»™i quy cá»§a cÃ´ng ty hoáº·c báº¥t ká»³ trong má»™t tá»• chá»©c nÃ o
-* Cáº£i thiá»‡n trong cÃ¡ch tÆ° duy giáº£i quyáº¿t váº¥n Ä‘á»
-* Há»c cÃ¡ch giao tiáº¿p tá»‘t hÆ¡n trong giao tiáº¿p háº±ng ngÃ y vÃ  trong cÃ´ng viá»‡c, xá»­ lÃ½ tÃ¬nh huá»‘ng
+* Nâng cao tính kỷ luật, chấp hành nghiêm chỉnh nội quy của công ty hoặc bất kỳ tổ chức nào.
+* Cải thiện cách tư duy giải quyết vấn đề, đặc biệt khi xử lý merge conflict và lỗi tích hợp trong điều kiện áp lực thời gian.
+* Học cách giao tiếp tốt hơn trong giao tiếp hằng ngày và trong công việc, xử lý tình huống.

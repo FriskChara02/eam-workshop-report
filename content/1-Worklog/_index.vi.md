@@ -1,37 +1,33 @@
 ---
-title: "Nháº­t kÃ½ cÃ´ng viá»‡c"
-date: 2024-01-01
+title: "Nhật ký công việc"
+date: 2026-05-04
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
+Phần này ghi lại tiến độ công việc hàng tuần trong suốt kỳ thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** thuộc chương trình **First Cloud AI Journey (FCAJ) Workforce Bootcamp**. Kỳ thực tập kéo dài khoảng 3 tháng (12 tuần), bao gồm cả lộ trình học AWS và đóng góp thực tế vào dự án nhóm **EAM Workspace**.
 
-**Trong trang nÃ y** báº¡n sáº½ cáº§n giá»›i thiá»‡u worklog cá»§a báº¡n **nhÆ° tháº¿ nÃ o**? Báº¡n hoÃ n thÃ nh chÆ°Æ¡ng trÃ¬nh trong vÃ²ng **bao nhiÃªu tuáº§n**? Báº¡n **Ä‘Ã£ lÃ m gÃ¬** trong cÃ¡c tuáº§n Ä‘Ã³?
+**Tuần 1:** [Làm quen với AWS và các dịch vụ cơ bản trong AWS](1.1-week1/)
 
+**Tuần 2:** [Tiếp tục tìm hiểu nền tảng AWS: Generative AI trên AWS và kiến thức cơ bản về tối ưu chi phí](1.2-week2/)
 
-ThÃ´ng thÆ°á»ng vÃ  cÅ©ng lÃ  tiÃªu chuáº©n, má»™t worklog Ä‘Æ°á»£c thá»±c hiá»‡n trong khoáº£ng 3 thÃ¡ng (trong suá»‘t thá»i gian thá»±c táº­p) vá»›i ná»™i dung cÃ¡c tuáº§n nhÆ° sau:
+**Tuần 3:** [Chính thức bắt đầu kỳ thực tập và tìm hiểu các khái niệm cốt lõi của AWS](1.3-week3/)
 
-**Tuáº§n 1:** [LÃ m quen vá»›i AWS vÃ  cÃ¡c dá»‹ch vá»¥ cÆ¡ báº£n trong AWS](1.1-week1/)
+**Tuần 4:** [Làm việc với AWS Budgets, IAM và networking trên VPC](1.4-week4/)
 
-**Tuáº§n 2:** [LÃ m cÃ´ng viá»‡c A...](1.2-week2/)
+**Tuần 5:** [Tìm hiểu sâu về Amazon EC2: instance, AMI, EBS Snapshot và SSM](1.5-week5/)
 
-**Tuáº§n 3:** [LÃ m cÃ´ng viá»‡c B...](1.3-week3/)
+**Tuần 6:** [Tham gia dự án EAM Workspace: module Session & Usage Billing và xác thực truy cập S3](1.6-week6/)
 
-**Tuáº§n 4:** [LÃ m cÃ´ng viá»‡c C...](1.4-week4/)
+**Tuần 7:** [Hosting trên S3/CloudFront và xây dựng nền tảng Employee Portal](1.7-week7/)
 
-**Tuáº§n 5:** [LÃ m cÃ´ng viá»‡c D...](1.5-week5/)
+**Tuần 8:** [Tìm hiểu database, scaling và networking; xây dựng tính năng Settings, Report và Feedback](1.8-week8/)
 
-**Tuáº§n 6:** [LÃ m cÃ´ng viá»‡c E...](1.6-week6/)
+**Tuần 9:** [Disaster recovery, tối ưu chi phí và hoàn thiện localization cho dự án](1.9-week9/)
 
-**Tuáº§n 7:** [LÃ m cÃ´ng viá»‡c G...](1.7-week7/)
+**Tuần 10:** [Giám sát với Grafana + CloudWatch, AWS Backup với SNS, IAM Identity Center và hoàn thiện báo cáo](1.10-week10/)
 
-**Tuáº§n 8:** [LÃ m cÃ´ng viá»‡c H...](1.8-week8/)
+**Tuần 11:** [Tham dự sự kiện industry insights AWS & Swinburne Vietnam; hoàn thiện các báo cáo thực tập](1.11-week11/)
 
-**Tuáº§n 9:** [LÃ m cÃ´ng viá»‡c I...](1.9-week9/)
-
-**Tuáº§n 10:** [LÃ m cÃ´ng viá»‡c L...](1.10-week10/)
-
-**Tuáº§n 11:** [LÃ m cÃ´ng viá»‡c M...](1.11-week11/)
-
-**Tuáº§n 12:** [LÃ m cÃ´ng viá»‡c N...](1.12-week12/)
+**Tuần 12:** [Rà soát toàn diện, regression testing, hoàn tất dự án và nộp báo cáo thực tập](1.12-week12/)

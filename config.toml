@@ -1,6 +1,5 @@
-baseURL = "https://dungg-z04.github.io/eam-workshop-report/"
-relativeURLs = false
-canonifyURLs = false
+baseURL = "https://FriskChara02.github.io/eam-workshop-report/"
+canonifyURLs = true
 defaultContentLanguage = "en"
 
 theme = "hugo-theme-learn"
@@ -12,7 +11,7 @@ home = [ "HTML", "RSS", "JSON" ]
   themeVariant = "eam"
   editURL = ""
   description = "Personal internship report and AWS deployment workshop for the EAM Workspace project."
-  author = "Dung"
+  author = "Loi Nguyen"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
@@ -27,13 +26,13 @@ label = "English"
 [[languages.en.menu.shortcuts]]
 name = "<i class='fab fa-github'></i> GitHub Repository"
 identifier = "GitHub Repository"
-url = "https://github.com/dungg-z04/eam-workshop-report"
+url = "https://github.com/FriskChara02/eam-workshop-report"
 weight = 20
 
 [[languages.en.menu.shortcuts]]
 name = "<i class='fas fa-project-diagram'></i> EAM Workspace"
 identifier = "EAM Workspace"
-url = "/2-Proposal/"
+url = "https://github.com/dungg-z04/quanlidoanhnghiep.git"
 weight = 30
 
 [languages.vi]
@@ -45,13 +44,13 @@ label = "Tiếng Việt"
 [[languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-github'></i> GitHub Repository"
 identifier = "GitHub Repository"
-url = "https://github.com/dungg-z04/eam-workshop-report"
+url = "https://github.com/FriskChara02/eam-workshop-report"
 weight = 20
 
 [[languages.vi.menu.shortcuts]]
 name = "<i class='fas fa-project-diagram'></i> EAM Workspace"
 identifier = "EAM Workspace"
-url = "/vi/2-Proposal/"
+url = "https://github.com/dungg-z04/quanlidoanhnghiep.git"
 weight = 30
 
 [markup]

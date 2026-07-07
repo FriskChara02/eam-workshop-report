@@ -36,14 +36,32 @@
       <hr />
       <ul>
         {{ if and hugo.IsMultilingual (not .Site.Params.DisableLanguageSwitchingButton) }}
+        {{/* Build a map: lang -> absolute Permalink for this page and all translations.
+             We use .Permalink (not .RelPermalink) because RelPermalink never includes
+             the baseURL subpath (e.g. "/eam-workshop-report/") on its own — that prefix
+             is only injected by Hugo's canonifyURLs post-processing, and only for real
+             href/src attributes, not for custom data-* attributes. .Permalink is always
+             a full absolute URL, so it's correct regardless of where it's stored. */}}
+        {{ $currentLang := .Page.Lang }}
+        {{ $langURLs := dict $currentLang .Permalink }}
+        {{ range .Translations }}
+          {{ $langURLs = merge $langURLs (dict .Lang .Permalink) }}
+        {{ end }}
         <li>
           <a class="padding">
             <i class="fas fa-language fa-fw"></i>
             <div class="select-style">
-              <select id="select-language" onchange="location = this.value;">
-                <option value="{{ .Permalink }}" selected>{{ .Language.Label | default .Lang }}</option>
-                {{ range .Translations }}
-                <option value="{{ .Permalink }}">{{ .Language.Label | default .Lang }}</option>
+              <select id="select-language">
+                {{ range $.Site.Languages }}
+                  {{ $lang := .Lang }}
+                  {{ $absURL := index $langURLs $lang }}
+                  {{ if $absURL }}
+                    {{ if eq $lang $currentLang }}
+                    <option selected data-rel="{{ $absURL }}">{{ .LanguageName }}</option>
+                    {{ else }}
+                    <option data-rel="{{ $absURL }}">{{ .LanguageName }}</option>
+                    {{ end }}
+                  {{ end }}
                 {{ end }}
               </select>
               <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="255px" height="255px" viewBox="0 0 255 255">
@@ -52,6 +70,23 @@
             </div>
           </a>
         </li>
+        <script>
+        (function() {
+          var sel = document.getElementById('select-language');
+          if (!sel) return;
+          sel.addEventListener('change', function() {
+            var opt = this.options[this.selectedIndex];
+            var target = opt.getAttribute('data-rel');
+            if (!target) return;
+            try {
+              var url = new URL(target);
+              window.location.href = window.location.origin + url.pathname + url.search + url.hash;
+            } catch (e) {
+              window.location.href = target;
+            }
+          });
+        })();
+        </script>
         {{ end }}
         {{ if $showvisitedlinks }}
         <li>

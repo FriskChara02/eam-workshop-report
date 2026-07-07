@@ -1,56 +1,30 @@
 ---
-title: "Worklog Tuáº§n 10"
-date: 2024-01-01
-weight: 2
+title: "Worklog Tuần 10"
+date: 2026-06-22
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
+### Thời gian: 22/06/2026 - 28/06/2026
 
-### Má»¥c tiÃªu tuáº§n 10:
+### Mục tiêu tuần 10:
 
-* Káº¿t ná»‘i, lÃ m quen vá»›i cÃ¡c thÃ nh viÃªn trong First Cloud AI Journey.
-* Hiá»ƒu dá»‹ch vá»¥ AWS cÆ¡ báº£n, cÃ¡ch dÃ¹ng console & CLI.
+* Khám phá các dịch vụ monitoring, backup và quản lý danh tính trên AWS.
+* Hoàn thiện và chỉnh sửa báo cáo workshop thực tập và báo cáo thực tập về trường.
 
-### CÃ¡c cÃ´ng viá»‡c cáº§n triá»ƒn khai trong tuáº§n nÃ y:
-| Thá»© | CÃ´ng viá»‡c                                                                                                                                                                                   | NgÃ y báº¯t Ä‘áº§u | NgÃ y hoÃ n thÃ nh | Nguá»“n tÃ i liá»‡u                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - LÃ m quen vá»›i cÃ¡c thÃ nh viÃªn FCAJ <br> - Äá»c vÃ  lÆ°u Ã½ cÃ¡c ná»™i quy, quy Ä‘á»‹nh táº¡i Ä‘Æ¡n vá»‹ thá»±c táº­p                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - TÃ¬m hiá»ƒu AWS vÃ  cÃ¡c loáº¡i dá»‹ch vá»¥ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Táº¡o AWS Free Tier account <br> - TÃ¬m hiá»ƒu AWS Console & AWS CLI <br> - **Thá»±c hÃ nh:** <br>&emsp; + Táº¡o AWS account <br>&emsp; + CÃ i AWS CLI & cáº¥u hÃ¬nh <br> &emsp; + CÃ¡ch sá»­ dá»¥ng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - TÃ¬m hiá»ƒu EC2 cÆ¡ báº£n: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - CÃ¡c cÃ¡ch remote SSH vÃ o EC2 <br> - TÃ¬m hiá»ƒu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thá»±c hÃ nh:** <br>&emsp; + Táº¡o EC2 instance <br>&emsp; + Káº¿t ná»‘i SSH <br>&emsp; + Gáº¯n EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc đã thực hiện trong tuần:
 
+* Tìm hiểu Grafana kết hợp với dữ liệu Amazon CloudWatch để xây dựng dashboard giám sát tùy chỉnh.
+* Làm quen với AWS IAM Identity Center (AWS Single Sign-On) để quản lý truy cập tập trung trên nhiều tài khoản AWS.
+* Tìm hiểu AWS Backup để tạo kế hoạch sao lưu, kết hợp với Amazon Simple Notification Service (SNS) để nhận cảnh báo tự động.
+* Chỉnh sửa và hoàn thiện báo cáo thực tập workshop (trang Hugo).
+* Viết và hoàn thành báo cáo thực tập tốt nghiệp nộp về trường (HUTECH).
 
-### Káº¿t quáº£ Ä‘áº¡t Ä‘Æ°á»£c tuáº§n 10:
+### Kết quả đạt được tuần 10:
 
-* Hiá»ƒu AWS lÃ  gÃ¬ vÃ  náº¯m Ä‘Æ°á»£c cÃ¡c nhÃ³m dá»‹ch vá»¥ cÆ¡ báº£n: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* ÄÃ£ táº¡o vÃ  cáº¥u hÃ¬nh AWS Free Tier account thÃ nh cÃ´ng.
-
-* LÃ m quen vá»›i AWS Management Console vÃ  biáº¿t cÃ¡ch tÃ¬m, truy cáº­p, sá»­ dá»¥ng dá»‹ch vá»¥ tá»« giao diá»‡n web.
-
-* CÃ i Ä‘áº·t vÃ  cáº¥u hÃ¬nh AWS CLI trÃªn mÃ¡y tÃ­nh bao gá»“m:
-  * Access Key
-  * Secret Key
-  * Region máº·c Ä‘á»‹nh
-  * ...
-
-* Sá»­ dá»¥ng AWS CLI Ä‘á»ƒ thá»±c hiá»‡n cÃ¡c thao tÃ¡c cÆ¡ báº£n nhÆ°:
-
-  * Kiá»ƒm tra thÃ´ng tin tÃ i khoáº£n & cáº¥u hÃ¬nh
-  * Láº¥y danh sÃ¡ch region
-  * Xem dá»‹ch vá»¥ EC2
-  * Táº¡o vÃ  quáº£n lÃ½ key pair
-  * Kiá»ƒm tra thÃ´ng tin dá»‹ch vá»¥ Ä‘ang cháº¡y
-  * ...
-
-* CÃ³ kháº£ nÄƒng káº¿t ná»‘i giá»¯a giao diá»‡n web vÃ  CLI Ä‘á»ƒ quáº£n lÃ½ tÃ i nguyÃªn AWS song song.
-* ...
-
-
+* Hiểu cách Grafana kéo metrics từ CloudWatch để tạo ra các dashboard phong phú, tùy biến cao hơn so với giao diện mặc định của CloudWatch.
+* Hiểu vai trò của AWS IAM Identity Center trong việc đơn giản hóa quản lý truy cập cho các tổ chức vận hành nhiều tài khoản AWS hoặc sử dụng enterprise identity provider.
+* Thiết lập được một kế hoạch backup cơ bản với AWS Backup, kết hợp SNS để thông báo trạng thái backup (thành công hoặc thất bại) một cách tự động.
+* Hoàn thiện nội dung báo cáo workshop trên trang Hugo, bao gồm đầy đủ các phần: Worklog, Proposal, Blogs, Events, Workshop, Self-Assessment và Sharing & Feedback.
+* Hoàn thành báo cáo thực tập tốt nghiệp nộp về HUTECH, tóm tắt đơn vị thực tập, nội dung công việc được phân công, phương pháp thực hiện và kết quả đạt được.

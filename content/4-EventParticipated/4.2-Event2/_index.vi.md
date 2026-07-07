@@ -1,122 +1,102 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-06-06
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
+# Bài thu hoạch "AWS Community Day"
 
-# BÃ i thu hoáº¡ch â€œGenAI-powered App-DB Modernization workshopâ€
+### Mục đích của sự kiện
 
-### Má»¥c ÄÃ­ch Cá»§a Sá»± Kiá»‡n
+- Chia sẻ kiến thức thực tế về nền tảng containerization (Docker).
+- Giới thiệu một dự án AI/an ninh mạng do sinh viên xây dựng, kết hợp AWS WAF và Machine Learning.
+- Trình diễn kiến trúc game multiplayer thời gian thực được xây dựng trên các dịch vụ serverless của AWS.
+- Củng cố các nguyên tắc làm việc nhóm cốt lõi khi làm project.
+- Giới thiệu GraphRAG như một cách kết hợp knowledge graph với generative AI trên AWS.
+- Chia sẻ một hành trình sự nghiệp thực tế từ IT Helpdesk lên Cloud/DevOps, kèm lời khuyên nghề nghiệp thiết thực.
 
-- Chia sáº» best practices trong thiáº¿t káº¿ á»©ng dá»¥ng hiá»‡n Ä‘áº¡i
-- Giá»›i thiá»‡u phÆ°Æ¡ng phÃ¡p DDD vÃ  event-driven architecture
-- HÆ°á»›ng dáº«n lá»±a chá»n compute services phÃ¹ há»£p
-- Giá»›i thiá»‡u cÃ´ng cá»¥ AI há»— trá»£ development lifecycle
+### Danh sách diễn giả
 
-### Danh SÃ¡ch Diá»…n Giáº£
+- **Bảo Huỳnh** - Junior Cloud Native Developer tại Endava Vietnam / Founder tại ITea Lab - "Docker – A Containerization Technology"
+- **Lê Hoàng Gia Đại** - Sinh viên năm cuối Đại học HUTECH, Đội AWS G3 - "Machine Learning-based Network Intrusion Detection System (NIDS) on AWS"
+- **Nguyễn Quốc Bảo** - "Multiplayer in the Cloud: Connecting Godot Clients with AWS WebSockets"
+- **Trương Huy Phước** - "The Art of Effective Teamwork"
+- **Việt Phát** - Sinh viên chuyên ngành AI tại Đại học Công nghệ Swinburne - "GraphRAG: Build GraphRAG Applications Using Amazon Bedrock and Amazon Neptune"
+- **Trần Trung Vinh** - System Administrator tại Central Retail Group - "A Practical Career Journey from IT Helpdesk to Senior Sysadmin and the First Steps Toward Cloud and DevOps"
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+### Nội dung nổi bật
 
-### Ná»™i Dung Ná»•i Báº­t
+#### Docker – A Containerization Technology
+- So sánh **Ảo hóa (Virtualization)** và **Đóng gói (Containerization)**, nêu bật nhược điểm của VM truyền thống: nặng nề, tốn tài nguyên (CPU, RAM, ổ cứng) vì mỗi VM phải chạy một hệ điều hành riêng.
+- Giới thiệu Docker: giải pháp đóng gói ứng dụng kèm tất cả thư viện cần thiết để chạy đồng nhất trên mọi môi trường ("Build once, run anywhere"), giúp tối ưu tài nguyên và khởi động cực nhanh so với VM.
+- Giải thích các cấu trúc cốt lõi: **Dockerfile** (tệp chỉ dẫn xây dựng layer cho image), **Docker Images** (hình ảnh đóng gói) và **Docker Containers** (ứng dụng đang chạy thực tế).
+- Giới thiệu các câu lệnh Docker CLI cơ bản và ứng dụng thực tế trong CI/CD, kiến trúc Microservices, môi trường Cloud-native.
 
-#### ÄÆ°a ra cÃ¡c áº£nh hÆ°á»Ÿng tiÃªu cá»±c cá»§a kiáº¿n trÃºc á»©ng dá»¥ng cÅ©
+#### Machine Learning-based Network Intrusion Detection System (NIDS) on AWS
+- Nêu hạn chế của **AWS WAF** truyền thống: dựa trên các quy tắc định sẵn (rule-based) nên khó chống lại các cuộc tấn công mới (zero-day) hoặc hành vi bất thường phức tạp.
+- Đề xuất giải pháp **NIDS kết hợp Machine Learning**: phát hiện xâm nhập mạng dựa trên phân tích hành vi để chủ động thích ứng với các mối đe dọa mới.
+- Huấn luyện mô hình sử dụng tập dữ liệu **CSE-CIC-IDS2018**, trải qua các bước tiền xử lý (làm sạch, cân bằng nhãn dữ liệu tấn công) và đánh giá mô hình bằng thuật toán **LightGBM**.
+- Kiến trúc trên AWS kết hợp nhiều dịch vụ: VPC, EC2, ALB, AWS WAF, Lambda, Kinesis, CloudWatch, đi kèm dashboard giám sát theo thời gian thực.
 
-- Thá»i gian release sáº£n pháº©m lÃ¢u â†’ Máº¥t doanh thu/bá» lá»¡ cÆ¡ há»™i
-- Hoáº¡t Ä‘á»™ng kÃ©m hiá»‡u quáº£ â†’ Máº¥t nÄƒng suáº¥t, tá»‘n kÃ©m chi phÃ­
-- KhÃ´ng tuÃ¢n thá»§ cÃ¡c quy Ä‘á»‹nh vá» báº£o máº­t â†’ Máº¥t an ninh, uy tÃ­n
+#### Multiplayer in the Cloud: Connecting Godot Clients with AWS WebSockets
+- So sánh các lựa chọn giao thức mạng: **UDP/ENet** (độ trễ thấp, hợp game bắn súng/đua xe), **HTTP Polling** (stateless, hợp cho BXH/đăng nhập) và **WebSocket** (kết nối hai chiều liên tục, hợp game theo lượt/chat).
+- Kiến trúc trên AWS: **Godot Client** kết nối qua **API Gateway WebSocket**, điều hướng qua các hàm **Lambda** để xử lý logic, lưu trữ thông tin phòng/trạng thái người chơi vào **DynamoDB**.
+- Phía Client (Godot): cách sử dụng lớp `WebSocketPeer` trong Godot 4 để mở kết nối, thiết lập vòng lặp game (`_process` và `poll()`), gửi dữ liệu JSON và nhận phản hồi từ server.
+- Thách thức & giải pháp: xử lý kết nối "rác" (stale connections), tối ưu chi phí quét DynamoDB, đặc tính stateless của Lambda, và định hướng tương lai dịch chuyển sang **AWS GameLift** cho các tựa game thời gian thực nặng hơn.
 
-#### Chuyá»ƒn Ä‘á»•i sang kiáº¿n trÃºc á»©ng dá»¥ng má»›i - Microservice Architecture
+#### The Art of Effective Teamwork
+- Nhấn mạnh câu nói "Many hands make light work" (đồng lòng hiệp lực làm nên chuyện) để tăng hiệu suất công việc.
+- Trình bày **4 Nguyên tắc Vàng**:
+  1. Mục tiêu rõ ràng và được chia sẻ chung (Clear & Shared Goals)
+  2. Đúng người, đúng việc/đúng vị trí (Right Person, Right Place)
+  3. Giao tiếp cởi mở và chủ động lắng nghe (Open Communication & Active Listening)
+  4. Tinh thần trách nhiệm cá nhân (Personal Accountability)
+- Giới thiệu các công cụ kỹ thuật số phổ biến hỗ trợ làm việc nhóm: **Trello, ClickUp, Google Workspace, Slack và Discord**.
 
-Chuyá»ƒn Ä‘á»•i thÃ nh há»‡ thá»‘ng modular â€“ tá»«ng chá»©c nÄƒng lÃ  má»™t **dá»‹ch vá»¥ Ä‘á»™c láº­p** giao tiáº¿p vá»›i nhau qua **sá»± kiá»‡n** vá»›i 3 trá»¥ cá»™t cá»‘t lÃµi:
+#### GraphRAG: Build GraphRAG Applications Using Amazon Bedrock and Amazon Neptune
+- Giải thích khái niệm và hạn chế của **RAG** truyền thống: giúp bổ sung kiến thức bên ngoài cho LLM tại thời điểm chạy để câu trả lời chính xác hơn, nhưng gặp hạn chế với câu hỏi cần suy luận qua nhiều bước (multi-hop) hoặc hiểu sâu mối quan hệ giữa các thực thể.
+- Giới thiệu sức mạnh của **GraphRAG**: kết hợp **Knowledge Graph** để lưu trữ tường minh các thực thể (Nodes) và mối quan hệ (Edges), cho phép duyệt đồ thị để suy luận đa bước phức tạp.
+- Hai cách triển khai trên AWS:
+  - **Fully Managed**: kết hợp **Amazon Bedrock Knowledge Bases** (trích xuất thực thể, tạo nhúng) và **Amazon Neptune Analytics** (lưu trữ và khám phá mối quan hệ đồ thị).
+  - **Custom Route**: dùng pipeline tùy biến với **LlamaIndex** để chuẩn bị dữ liệu và **Amazon Neptune** để thực hiện các truy vấn Cypher nâng cao.
 
-- **Queue Management**: Xá»­ lÃ½ tÃ¡c vá»¥ báº¥t Ä‘á»“ng bá»™
-- **Caching Strategy:** Tá»‘i Æ°u performance
-- **Message Handling:** Giao tiáº¿p linh hoáº¡t giá»¯a services
+#### A Practical Career Journey from IT Helpdesk to Senior Sysadmin
+- Chia sẻ hành trình sự nghiệp thực tế: từ vị trí **IT Helpdesk** (không xuất thân từ trường đại học top đầu) tiến lên thành **Senior Sysadmin** nhờ nỗ lực tự học và tư duy muốn hiểu sâu cách hệ thống vận hành, thay vì chỉ hỗ trợ kỹ thuật đơn thuần.
+- Mô tả công việc của một Sysadmin: quản lý máy chủ, mạng, vá lỗi bảo mật, giám sát, và các bài học xương máu (tự động hóa tác vụ lặp lại, viết tài liệu chỉ dẫn đầy đủ, tuyệt đối không thử nghiệm trực tiếp trên Production).
+- Mô tả sự chuyển dịch sang **Cloud & DevOps**: từ hạ tầng vật lý (On-Premise) sang hạ tầng đám mây (AWS, cấp phát linh hoạt, dùng bao nhiêu trả bấy nhiêu), ứng dụng **Infrastructure as Code (Terraform)** và văn hóa DevOps (CI/CD, Docker).
+- Lời khuyên nghề nghiệp: tập trung vào các dự án thực tế khi chuẩn bị phỏng vấn; nên đi sâu vào 1-2 kỹ năng cốt lõi trước khi học quá nhiều thứ cùng lúc; một portfolio sản phẩm thực tế luôn có giá trị hơn chỉ có chứng chỉ lý thuyết.
 
-#### Domain-Driven Design (DDD)
+### Những gì học được
 
-- **PhÆ°Æ¡ng phÃ¡p 4 bÆ°á»›c**: XÃ¡c Ä‘á»‹nh domain events â†’ sáº¯p xáº¿p timeline â†’ identify actors â†’ xÃ¡c Ä‘á»‹nh bounded contexts
-- **Case study bookstore**: Minh há»a cÃ¡ch Ã¡p dá»¥ng DDD thá»±c táº¿
-- **Context mapping**: 7 patterns tÃ­ch há»£p bounded contexts
+- **Kiến thức nền về containerization rất quan trọng**: hiểu Docker image/container là nền tảng trước khi làm với các dịch vụ điều phối container (ECS, EKS,...).
+- **Bảo mật cần vượt ra ngoài các rule tĩnh**: kết hợp WAF rule-based với phân tích hành vi bằng ML có thể bắt được các mối đe dọa mà hệ thống rule-based bỏ lỡ.
+- **Serverless có thể vận hành hệ thống thời gian thực**, nhưng các dịch vụ stateless như Lambda và mô hình tính phí theo request (DynamoDB) đòi hỏi thiết kế cẩn thận về trạng thái kết nối và chi phí.
+- **Làm việc nhóm có các nguyên tắc cụ thể, có thể áp dụng lại** (mục tiêu rõ ràng, đúng người đúng việc, giao tiếp cởi mở, trách nhiệm cá nhân) - không chỉ là lời khuyên "soft" mơ hồ.
+- **GraphRAG mở rộng khả năng của RAG** bằng cách thêm suy luận quan hệ tường minh, rất giá trị cho các hệ thống cần câu trả lời đa bước, có liên quan đến mối quan hệ giữa thực thể.
+- **Phát triển sự nghiệp trong ngành công nghệ không cần điểm khởi đầu "hoàn hảo"** - đi sâu vào 1-2 kỹ năng, có dự án thực tế, và tư duy hiểu "tại sao" thay vì chỉ "làm thế nào" quan trọng hơn xuất phát điểm.
 
-#### Event-Driven Architecture
+### Ứng dụng vào công việc
 
-- **3 patterns tÃ­ch há»£p**: Publish/Subscribe, Point-to-point, Streaming
-- **Lá»£i Ã­ch**: Loose coupling, scalability, resilience
-- **So sÃ¡nh sync vs async**: Hiá»ƒu rÃµ trade-offs (sá»± Ä‘Ã¡nh Ä‘á»•i)
+- Dùng kiến thức Docker để hiểu rõ hơn việc backend của EAM Workspace có thể được container hóa trong tương lai để triển khai nhất quán hơn giữa các môi trường.
+- Áp dụng trực tiếp **4 Nguyên tắc Vàng về Teamwork** vào dự án nhóm EAM Workspace - đặc biệt là "đúng người, đúng việc", giống với cách nhóm đã phân chia trách nhiệm (Person 1-5).
+- Học theo các bài học xương máu của Sysadmin - "viết tài liệu đầy đủ" và "không bao giờ test trực tiếp trên production" - khi chuẩn bị deployment notes AWS và buổi demo cuối kỳ cho dự án.
+- Ghi nhớ các phần GraphRAG/NIDS như nguồn cảm hứng cho các ý tưởng kiến trúc AWS nâng cao hơn cho các dự án cá nhân trong tương lai, vượt ra ngoài nhu cầu hiện tại của EAM Workspace.
 
-#### Compute Evolution
+### Trải nghiệm trong sự kiện
 
-- **Shared Responsibility Model**: Tá»« EC2 â†’ ECS â†’ Fargate â†’ Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lá»±a chá»n phÃ¹ há»£p
+Buổi Community Day này tổng hợp rất nhiều chủ đề đa dạng - từ công nghệ container ở mức nền tảng, đến bảo mật ứng dụng AI, kiến trúc game multiplayer thời gian thực, nguyên tắc làm việc nhóm, GraphRAG, và một câu chuyện sự nghiệp rất thật. Một vài điều mình rút ra:
 
-#### Amazon Q Developer
+- Phần **Docker** giúp mình có mô hình tư duy rõ ràng hơn về việc tại sao container lại nhẹ hơn VM, từ đó hiểu hơn các trao đổi trong nhóm về deployment và tính nhất quán giữa các môi trường.
+- Phần **NIDS + ML** cho thấy một ví dụ cụ thể về việc vượt ra ngoài các rule mặc định của AWS WAF, liên hệ tốt với các rủi ro bảo mật đã được đề cập trong phần đánh giá rủi ro của dự án nhóm mình.
+- Phần **Godot + AWS WebSockets** là một góc nhìn thú vị về cách các thành phần serverless stateless (Lambda, DynamoDB) vẫn có thể phục vụ một trải nghiệm thời gian thực, có trạng thái như game multiplayer, miễn là thiết kế đúng để khắc phục hạn chế của chúng.
+- Phần **Teamwork** củng cố những bài học mình đã áp dụng trong dự án EAM Workspace - đặc biệt là tầm quan trọng của mục tiêu rõ ràng, chung và việc phân đúng người vào đúng phần của hệ thống.
+- Phần chia sẻ hành trình sự nghiệp của một **Sysadmin** mang tính động viên cá nhân rất lớn: nhắc mình rằng việc tự học đều đặn và sự tò mò muốn hiểu "cách mọi thứ thực sự hoạt động" quan trọng hơn một xuất phát điểm học thuật hoàn hảo.
 
-- **SDLC automation**: Tá»« planning Ä‘áº¿n maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+#### Một số hình ảnh khi tham gia sự kiện
+![Hình ảnh chứng minh](/images/4-EventParticipated/Event02-01.png)
+![Hình ảnh chứng minh](/images/4-EventParticipated/Event02-02.png)
+![Hình ảnh chứng minh](/images/4-EventParticipated/Event02-03.png)
 
-### Nhá»¯ng GÃ¬ Há»c ÄÆ°á»£c
-
-#### TÆ° Duy Thiáº¿t Káº¿
-
-- **Business-first approach**: LuÃ´n báº¯t Ä‘áº§u tá»« business domain, khÃ´ng pháº£i technology
-- **Ubiquitous language**: Importance cá»§a common vocabulary giá»¯a business vÃ  tech teams
-- **Bounded contexts**: CÃ¡ch identify vÃ  manage complexity trong large systems
-
-#### Kiáº¿n TrÃºc Ká»¹ Thuáº­t
-
-- **Event storming technique**: PhÆ°Æ¡ng phÃ¡p thá»±c táº¿ Ä‘á»ƒ mÃ´ hÃ¬nh hÃ³a quy trÃ¬nh kinh doanh
-- Sá»­ dá»¥ng **Event-driven communication** thay vÃ¬ synchronous calls
-- **Integration patterns**: Hiá»ƒu khi nÃ o dÃ¹ng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chá»n tá»« VM â†’ containers â†’ serverless
-
-#### Chiáº¿n LÆ°á»£c Hiá»‡n Äáº¡i HÃ³a
-
-- **Phased approach**: KhÃ´ng rush, pháº£i cÃ³ roadmap rÃµ rÃ ng
-- **7Rs framework**: Nhiá»u con Ä‘Æ°á»ng khÃ¡c nhau tÃ¹y thuá»™c vÃ o Ä‘áº·c Ä‘iá»ƒm cá»§a má»—i á»©ng dá»¥ng
-- **ROI measurement**: Cost reduction + business agility
-
-### á»¨ng Dá»¥ng VÃ o CÃ´ng Viá»‡c
-
-- **Ãp dá»¥ng DDD** cho project hiá»‡n táº¡i: Event storming sessions vá»›i business team
-- **Refactor microservices**: Sá»­ dá»¥ng bounded contexts Ä‘á»ƒ identify service boundaries
-- **Implement event-driven patterns**: Thay tháº¿ má»™t sá»‘ sync calls báº±ng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho má»™t sá»‘ use cases phÃ¹ há»£p
-- **Try Amazon Q Developer**: Integrate vÃ o development workflow Ä‘á»ƒ boost productivity
-
-### Tráº£i nghiá»‡m trong event
-
-Tham gia workshop **â€œGenAI-powered App-DB Modernizationâ€** lÃ  má»™t tráº£i nghiá»‡m ráº¥t bá»• Ã­ch, giÃºp tÃ´i cÃ³ cÃ¡i nhÃ¬n toÃ n diá»‡n vá» cÃ¡ch hiá»‡n Ä‘áº¡i hÃ³a á»©ng dá»¥ng vÃ  cÆ¡ sá»Ÿ dá»¯ liá»‡u báº±ng cÃ¡c phÆ°Æ¡ng phÃ¡p vÃ  cÃ´ng cá»¥ hiá»‡n Ä‘áº¡i. Má»™t sá»‘ tráº£i nghiá»‡m ná»•i báº­t:
-
-#### Há»c há»i tá»« cÃ¡c diá»…n giáº£ cÃ³ chuyÃªn mÃ´n cao
-- CÃ¡c diá»…n giáº£ Ä‘áº¿n tá»« AWS vÃ  cÃ¡c tá»• chá»©c cÃ´ng nghá»‡ lá»›n Ä‘Ã£ chia sáº» **best practices** trong thiáº¿t káº¿ á»©ng dá»¥ng hiá»‡n Ä‘áº¡i.
-- Qua cÃ¡c case study thá»±c táº¿, tÃ´i hiá»ƒu rÃµ hÆ¡n cÃ¡ch Ã¡p dá»¥ng **Domain-Driven Design (DDD)** vÃ  **Event-Driven Architecture** vÃ o cÃ¡c project lá»›n.
-
-#### Tráº£i nghiá»‡m ká»¹ thuáº­t thá»±c táº¿
-- Tham gia cÃ¡c phiÃªn trÃ¬nh bÃ y vá» **event storming** giÃºp tÃ´i hÃ¬nh dung cÃ¡ch **mÃ´ hÃ¬nh hÃ³a quy trÃ¬nh kinh doanh** thÃ nh cÃ¡c domain events.
-- Há»c cÃ¡ch **phÃ¢n tÃ¡ch microservices** vÃ  xÃ¡c Ä‘á»‹nh **bounded contexts** Ä‘á»ƒ quáº£n lÃ½ sá»± phá»©c táº¡p cá»§a há»‡ thá»‘ng lá»›n.
-- Hiá»ƒu rÃµ trade-offs giá»¯a **synchronous vÃ  asynchronous communication** cÅ©ng nhÆ° cÃ¡c pattern tÃ­ch há»£p nhÆ° **pub/sub, point-to-point, streaming**.
-
-#### á»¨ng dá»¥ng cÃ´ng cá»¥ hiá»‡n Ä‘áº¡i
-- Trá»±c tiáº¿p tÃ¬m hiá»ƒu vá» **Amazon Q Developer**, cÃ´ng cá»¥ AI há»— trá»£ SDLC tá»« láº­p káº¿ hoáº¡ch Ä‘áº¿n maintenance.
-- Há»c cÃ¡ch **tá»± Ä‘á»™ng hÃ³a code transformation** vÃ  pilot serverless vá»›i **AWS Lambda**, tá»« Ä‘Ã³ nÃ¢ng cao nÄƒng suáº¥t phÃ¡t triá»ƒn.
-
-#### Káº¿t ná»‘i vÃ  trao Ä‘á»•i
-- Workshop táº¡o cÆ¡ há»™i trao Ä‘á»•i trá»±c tiáº¿p vá»›i cÃ¡c chuyÃªn gia, Ä‘á»“ng nghiá»‡p vÃ  team business, giÃºp **nÃ¢ng cao ngÃ´n ngá»¯ chung (ubiquitous language)** giá»¯a business vÃ  tech.
-- Qua cÃ¡c vÃ­ dá»¥ thá»±c táº¿, tÃ´i nháº­n ra táº§m quan trá»ng cá»§a **business-first approach**, luÃ´n báº¯t Ä‘áº§u tá»« nhu cáº§u kinh doanh thay vÃ¬ chá»‰ táº­p trung vÃ o cÃ´ng nghá»‡.
-
-#### BÃ i há»c rÃºt ra
-- Viá»‡c Ã¡p dá»¥ng DDD vÃ  event-driven patterns giÃºp giáº£m **coupling**, tÄƒng **scalability** vÃ  **resilience** cho há»‡ thá»‘ng.
-- Chiáº¿n lÆ°á»£c hiá»‡n Ä‘áº¡i hÃ³a cáº§n **phased approach** vÃ  Ä‘o lÆ°á»ng **ROI**, khÃ´ng nÃªn vá»™i vÃ ng chuyá»ƒn Ä‘á»•i toÃ n bá»™ há»‡ thá»‘ng.
-- CÃ¡c cÃ´ng cá»¥ AI nhÆ° Amazon Q Developer cÃ³ thá»ƒ **boost productivity** náº¿u Ä‘Æ°á»£c tÃ­ch há»£p vÃ o workflow phÃ¡t triá»ƒn hiá»‡n táº¡i.
-
-#### Má»™t sá»‘ hÃ¬nh áº£nh khi tham gia sá»± kiá»‡n
-* ThÃªm cÃ¡c hÃ¬nh áº£nh cá»§a cÃ¡c báº¡n táº¡i Ä‘Ã¢y
-> Tá»•ng thá»ƒ, sá»± kiá»‡n khÃ´ng chá»‰ cung cáº¥p kiáº¿n thá»©c ká»¹ thuáº­t mÃ  cÃ²n giÃºp tÃ´i thay Ä‘á»•i cÃ¡ch tÆ° duy vá» thiáº¿t káº¿ á»©ng dá»¥ng, hiá»‡n Ä‘áº¡i hÃ³a há»‡ thá»‘ng vÃ  phá»‘i há»£p hiá»‡u quáº£ hÆ¡n giá»¯a cÃ¡c team.
+> Tổng thể, sự kiện này kết hợp nội dung kỹ thuật sâu (container, bảo mật ML, hệ thống serverless thời gian thực, GraphRAG) với các hướng dẫn về kỹ năng mềm và sự nghiệp thực tế, giúp mình có thêm ý tưởng kỹ thuật mới và một góc nhìn rõ ràng hơn về cách phát triển bản thân trong lĩnh vực cloud.
