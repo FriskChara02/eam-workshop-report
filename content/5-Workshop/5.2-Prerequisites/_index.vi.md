@@ -34,6 +34,16 @@ Sau khi chọn Region, kiểm tra lại góc phải trên của AWS Console đ�
 
 Region đang chọn phải là Region được dùng xuyên suốt workshop. Việc thống nhất Region giúp tránh lỗi kết nối giữa Elastic Beanstalk, API Gateway, RDS và SES.
 
+## Kiểm tra branch triển khai
+
+Trước khi kết nối AWS Amplify, cần xác định branch GitHub được dùng để triển khai frontend.
+
+![GitHub branch dùng để triển khai frontend bằng Amplify](/eam-workshop-report/images/5-Workshop/5.2-Prerequisites/5.2.2-github-branch.png)
+
+*Hình 5.2.2. GitHub branch dùng để triển khai frontend bằng Amplify.*
+
+Cần ghi lại đúng branch deploy, ví dụ `aws-architecture`, vì Amplify sẽ lấy source code từ branch này để build và deploy frontend.
+
 ## Công cụ local
 
 Cài đặt và kiểm tra các công cụ sau:
@@ -82,16 +92,6 @@ Output build của frontend:
 ```text
 frontend/dist
 ```
-
-## Kiểm tra branch triển khai
-
-Trước khi kết nối AWS Amplify, cần xác định branch GitHub được dùng để triển khai frontend.
-
-![GitHub branch dùng để triển khai frontend bằng Amplify](/eam-workshop-report/images/5-Workshop/5.2-Prerequisites/5.2.2-github-branch.png)
-
-*Hình 5.2.2. GitHub branch dùng để triển khai frontend bằng Amplify.*
-
-Cần ghi lại đúng branch deploy, ví dụ `aws-architecture`, vì Amplify sẽ lấy source code từ branch này để build và deploy frontend.
 
 ## Biến môi trường backend
 
