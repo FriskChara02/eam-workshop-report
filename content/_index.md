@@ -21,7 +21,7 @@ chapter: false
   <div class="eam-profile-item"><strong>Class</strong>22DTHH1</div>
   <div class="eam-profile-item"><strong>Internship Company</strong>Amazon Web Services Viet Nam Company Limited</div>
   <div class="eam-profile-item"><strong>Internship Position</strong>Workforce Bootcamp - First Cloud AI Journey</div>
-  <div class="eam-profile-item"><strong>Internship Duration</strong>From 04/05/2026 to 10/07/2026</div>
+  <div class="eam-profile-item"><strong>Internship Duration</strong>From 05/05/2026 to 30/07/2026</div>
 </div>
 
 ![Profile picture](/images/MyAvatar.jpg)

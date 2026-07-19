@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam (First Cloud AI Journey)** từ **04/05/2026** đến **10/07/2026**, mình đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.
+Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam (First Cloud AI Journey)** từ **05/05/2026** đến **30/07/2026**, mình đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.
 
 Mình đã tham gia dự án nhóm **EAM Workspace** với vai trò **Frontend nhân viên, QA, Seed Data và Demo**, xây dựng portal phía nhân viên, chuẩn bị test case thủ công, tổ chức seed data và giúp dự án sẵn sàng để demo - đồng thời hoàn thành chương trình học AWS của First Cloud AI Journey (EC2, IAM, VPC, S3, RDS, CloudFront, Auto Scaling,...). Qua đó, mình đã cải thiện kỹ năng về **phát triển frontend (React), kiểm thử thủ công (QA), thiết kế seed data cho database, localization (Việt/Anh), làm việc với Git theo nhóm và các dịch vụ AWS cốt lõi**.
 

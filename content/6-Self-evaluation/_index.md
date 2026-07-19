@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services Vietnam (First Cloud AI Journey)** from **04/05/2026** to **10/07/2026**, I had the opportunity to learn, practice and apply the knowledge acquired in school to a real-world working environment.
+During my internship at **Amazon Web Services Vietnam (First Cloud AI Journey)** from **05/05/2026** to **30/07/2026**, I had the opportunity to learn, practice and apply the knowledge acquired in school to a real-world working environment.
 
 I participated in the **EAM Workspace** team project as **Employee Frontend, QA, Seed Data and Demo**, building the employee-facing portal, preparing manual test cases, organizing seed data and getting the project demo-ready - while also completing the AWS curriculum of the First Cloud AI Journey program (EC2, IAM, VPC, S3, RDS, CloudFront, Auto Scaling and more). Through this, I improved my skills in **frontend development (React), manual QA and testing, database seed data design, localization (Vietnamese/English), Git collaboration and core AWS services**.
 

@@ -21,7 +21,7 @@ chapter: false
   <div class="eam-profile-item"><strong>Lớp</strong>22DTHH1</div>
   <div class="eam-profile-item"><strong>Đơn vị thực tập</strong>Công ty TNHH Amazon Web Services Việt Nam</div>
   <div class="eam-profile-item"><strong>Vị trí thực tập</strong>Workforce Bootcamp - First Cloud AI Journey</div>
-  <div class="eam-profile-item"><strong>Thời gian thực tập</strong>Từ 04/05/2026 đến 10/07/2026</div>
+  <div class="eam-profile-item"><strong>Thời gian thực tập</strong>Từ 05/05/2026 đến 30/07/2026</div>
 </div>
 
 ![Ảnh đại diện](/images/MyAvatar.jpg)
