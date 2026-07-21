@@ -1,12 +1,12 @@
 ---
 title: "Week 5 Worklog"
-date: 2026-05-18
+date: 2026-06-02
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Period: 18/05/2026 - 24/05/2026
+### Period: 02/06/2026 - 08/06/2026
 
 ### Week 5 Objectives:
 

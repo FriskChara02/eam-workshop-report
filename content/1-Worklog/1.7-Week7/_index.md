@@ -1,12 +1,12 @@
 ---
 title: "Week 7 Worklog"
-date: 2026-06-01
+date: 2026-06-16
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Period: 01/06/2026 - 07/06/2026
+### Period: 16/06/2026 - 22/06/2026
 
 ### Week 7 Objectives:
 

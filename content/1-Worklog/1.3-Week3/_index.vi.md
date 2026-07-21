@@ -1,12 +1,12 @@
 ---
 title: "Worklog Tuần 3"
-date: 2026-05-04
+date: 2026-05-19
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Thời gian: 04/05/2026 - 10/05/2026
+### Thời gian: 19/05/2026 - 25/05/2026
 
 ### Mục tiêu tuần 3:
 
@@ -15,7 +15,6 @@ pre: " <b> 1.3. </b> "
 
 ### Các công việc đã thực hiện trong tuần:
 
-* Tham gia meeting online kickoff với các Anh Chị AWS.
 * Tìm hiểu tổng quan về AWS và các quy định của chương trình First Cloud AI Journey (FCAJ).
 * Nghiên cứu lộ trình học tổng thể trong suốt kỳ thực tập.
 * Tìm hiểu Workshop Template dùng cho báo cáo cuối kỳ.

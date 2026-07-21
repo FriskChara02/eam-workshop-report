@@ -1,12 +1,12 @@
 ---
 title: "Week 10 Worklog"
-date: 2026-06-22
+date: 2026-07-07
 weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Period: 22/06/2026 - 28/06/2026
+### Period: 07/07/2026 - 13/07/2026
 
 ### Week 10 Objectives:
 

@@ -1,12 +1,12 @@
 ---
 title: "Worklog Tuần 6"
-date: 2026-05-25
+date: 2026-06-09
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Thời gian: 25/05/2026 - 31/05/2026
+### Thời gian: 09/06/2026 - 15/06/2026
 
 ### Mục tiêu tuần 6:
 

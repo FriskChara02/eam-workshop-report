@@ -1,12 +1,12 @@
 ---
 title: "Week 3 Worklog"
-date: 2026-05-04
+date: 2026-05-19
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Period: 04/05/2026 - 10/05/2026
+### Period: 19/05/2026 - 25/05/2026
 
 ### Week 3 Objectives:
 
@@ -15,7 +15,6 @@ pre: " <b> 1.3. </b> "
 
 ### Tasks carried out this week:
 
-* Joined the online kickoff meeting with AWS mentors.
 * Studied an overview of AWS and the rules/regulations of the First Cloud AI Journey (FCAJ) program.
 * Researched the overall learning roadmap for the internship.
 * Reviewed the Workshop Template required for the final project report.

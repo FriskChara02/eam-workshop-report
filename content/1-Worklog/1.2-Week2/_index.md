@@ -1,12 +1,12 @@
 ---
 title: "Week 2 Worklog"
-date: 2026-04-27
+date: 2026-05-12
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Period: 27/04/2026 - 03/05/2026
+### Period: 12/05/2026 - 18/05/2026
 
 ### Week 2 Objectives:
 

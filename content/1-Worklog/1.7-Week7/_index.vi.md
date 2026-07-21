@@ -1,12 +1,12 @@
 ---
 title: "Worklog Tuần 7"
-date: 2026-06-01
+date: 2026-06-16
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Thời gian: 01/06/2026 - 07/06/2026
+### Thời gian: 16/06/2026 - 22/06/2026
 
 ### Mục tiêu tuần 7:
 

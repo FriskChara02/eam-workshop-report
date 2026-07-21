@@ -1,12 +1,12 @@
 ---
 title: "Week 1 Worklog"
-date: 2026-04-20
+date: 2026-05-05
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Period: 20/04/2026 - 26/04/2026
+### Period: 05/05/2026 - 11/05/2026
 
 ### Week 1 Objectives:
 
@@ -15,6 +15,7 @@ pre: " <b> 1.1. </b> "
 
 ### Tasks carried out this week:
 
+* Joined the online kickoff meeting with AWS mentors.
 * Watched **"Prologue: Know before you join First Cloud AI Journey"**.
 * Watched **"First Cloud Journey Kick off 2024"**.
 * Studied the following topics:

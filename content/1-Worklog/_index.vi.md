@@ -1,6 +1,6 @@
 ---
 title: "Nhật ký công việc"
-date: 2026-05-04
+date: 2026-05-05
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -24,10 +24,10 @@ Phần này ghi lại tiến độ công việc hàng tuần trong suốt kỳ t
 
 **Tuần 8:** [Tìm hiểu database, scaling và networking; xây dựng tính năng Settings, Report và Feedback](1.8-week8/)
 
-**Tuần 9:** [Disaster recovery, tối ưu chi phí và hoàn thiện localization cho dự án](1.9-week9/)
+**Tuần 9:** [Disaster recovery, tối ưu chi phí, chuẩn bị triển khai lên AWS và AWS & Swinburne Vietnam study tour](1.9-week9/)
 
 **Tuần 10:** [Giám sát với Grafana + CloudWatch, AWS Backup với SNS, IAM Identity Center và hoàn thiện báo cáo](1.10-week10/)
 
-**Tuần 11:** [Tham dự sự kiện industry insights AWS & Swinburne Vietnam; hoàn thiện các báo cáo thực tập](1.11-week11/)
+**Tuần 11:** [Hoàn thiện báo cáo thực tập và suy ngẫm về định hướng phát triển sự nghiệp](1.11-week11/)
 
 **Tuần 12:** [Rà soát toàn diện, regression testing, hoàn tất dự án và nộp báo cáo thực tập](1.12-week12/)

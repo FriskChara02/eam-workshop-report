@@ -1,12 +1,12 @@
 ---
 title: "Week 8 Worklog"
-date: 2026-06-08
+date: 2026-06-23
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Period: 08/06/2026 - 14/06/2026
+### Period: 23/06/2026 - 29/06/2026
 
 ### Week 8 Objectives:
 

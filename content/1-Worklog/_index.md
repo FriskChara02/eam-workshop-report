@@ -1,6 +1,6 @@
 ---
 title: "Worklog"
-date: 2026-05-04
+date: 2026-05-05
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -24,10 +24,10 @@ This section documents my weekly progress throughout the internship at **Amazon 
 
 **Week 8:** [Exploring databases, scaling and networking; building Settings, Report and Feedback features](1.8-week8/)
 
-**Week 9:** [Disaster recovery, cost optimization and finalizing localization for the project](1.9-week9/)
+**Week 9:** [Disaster recovery, cost optimization, AWS deployment preparation and AWS & Swinburne Vietnam study tour](1.9-week9/)
 
 **Week 10:** [Monitoring with Grafana + CloudWatch, AWS Backup with SNS, IAM Identity Center and finalizing reports](1.10-week10/)
 
-**Week 11:** [Attending AWS & Swinburne Vietnam industry insights event; finalizing internship reports](1.11-week11/)
+**Week 11:** [Finalizing internship reports and reflecting on career development framework](1.11-week11/)
 
 **Week 12:** [Final review, regression testing, project wrap-up and internship report submission](1.12-week12/)

@@ -1,12 +1,12 @@
 ---
 title: "Worklog Tuần 1"
-date: 2026-04-20
+date: 2026-05-05
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Thời gian: 17/04/2026 - 26/04/2026
+### Thời gian: 05/05/2026 - 11/05/2026
 
 ### Mục tiêu tuần 1:
 
@@ -15,6 +15,7 @@ pre: " <b> 1.1. </b> "
 
 ### Các công việc đã thực hiện trong tuần:
 
+* Tham gia meeting online kickoff với các Anh Chị AWS.
 * Xem video **"Prologue: Know before you join First Cloud AI Journey"**.
 * Xem video **"First Cloud Journey Kick off 2024"**.
 * Học các nội dung:

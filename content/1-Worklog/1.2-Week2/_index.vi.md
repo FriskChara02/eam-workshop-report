@@ -1,12 +1,12 @@
 ---
 title: "Worklog Tuần 2"
-date: 2026-04-27
+date: 2026-05-12
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Thời gian: 27/04/2026 - 03/05/2026
+### Thời gian: 12/05/2026 - 18/05/2026
 
 ### Mục tiêu tuần 2:
 
