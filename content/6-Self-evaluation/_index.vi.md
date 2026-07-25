@@ -45,7 +45,7 @@ Mình tiếp cận mỗi tuần với thái độ chủ động, hoàn thành c�
 - Toàn bộ ứng dụng đạt được hỗ trợ song ngữ nhất quán trên tất cả màn hình.
 - Seed data ổn định, tái sử dụng được qua tất cả các lần demo mà không có lỗi duplicate record.
 - Hoàn thành lộ trình học AWS trong **12 tuần** với **hơn 15 dịch vụ**: EC2, IAM, VPC, S3, RDS, CloudFront, Auto Scaling, CloudWatch, DynamoDB, ElastiCache, Lambda, Elastic Beanstalk, Amplify, AWS Backup, IAM Identity Center và tích hợp Grafana + CloudWatch.
-- Đăng **3 bài blog kỹ thuật** lên AWS Study Group VN và tham dự **4 sự kiện cộng đồng**.
+- Đăng **3 bài blog kỹ thuật** lên AWS Study Group VN và tham dự **5 sự kiện cộng đồng**.
 
 ---
 
@@ -101,7 +101,7 @@ Tuần 7-9 yêu cầu tiến độ đồng thời trên employee portal, localiz
 
 **Trong chương trình First Cloud AI Journey:**
 - Đăng **3 bài blog kỹ thuật** lên AWS Study Group VN về: định tuyến egress Control Plane của Amazon EKS, tích hợp EKS Auto Mode + Istio Ambient Mesh và AWS Continuum - đóng góp kiến thức trở lại cho cộng đồng học tập FCAJ rộng hơn.
-- Tham dự và có bài thu hoạch cho **4 sự kiện cộng đồng** (Community Sharing Day, AWS Community Day, FC Community Day, AWS & Swinburne Vietnam Study Tour) với bài học cụ thể được ghi lại trong báo cáo workshop.
+- Tham dự và có bài thu hoạch cho **5 sự kiện cộng đồng** (Community Sharing Day, AWS Community Day, FC Community Day, AWS & Swinburne Vietnam Study Tour, Agentic AI Build Week Hackathon) với bài học cụ thể được ghi lại trong báo cáo workshop.
 
 ---
 

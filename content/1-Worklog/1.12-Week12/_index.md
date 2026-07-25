@@ -35,5 +35,5 @@ pre: " <b> 1.12. </b> "
 * Delivered a complete, bilingual (Vietnamese/English) workshop report on the Hugo static site covering all required sections.
 * Submitted the HUTECH graduation internship report on time, covering the internship company overview, assigned tasks, methods and results achieved.
 * The EAM Workspace team project is demo-ready: frontend and backend deployed on AWS, seed data loaded, all major workflows verified end-to-end.
-* All personal deliverables completed: 3 blog posts published, 4 community events attended and documented, Employee Portal built and tested, QA checklist and demo script finalized.
+* All personal deliverables completed: 3 blog posts published, 5 community events attended and documented, Employee Portal built and tested, QA checklist and demo script finalized.
 * Concluded the internship with a solid foundation in AWS services (EC2, IAM, VPC, S3, RDS, CloudFront, CloudWatch, Elastic Beanstalk, Amplify, DynamoDB and more), full-stack React/Node.js development and practical cloud deployment experience.

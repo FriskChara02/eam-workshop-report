@@ -8,7 +8,7 @@ pre: " <b> 4. </b> "
 
 > Trong phần này, mình liệt kê và mô tả chi tiết các sự kiện đã tham gia trong suốt quá trình thực tập.
 
-Trong quá trình thực tập, mình đã tham gia 4 events với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích.
+Trong quá trình thực tập, mình đã tham gia 5 events với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích.
 
 ### [Event 1](4.1-Event1/)
 &emsp;**Tên sự kiện:** Community Sharing Day
@@ -51,3 +51,14 @@ Trong quá trình thực tập, mình đã tham gia 4 events với mỗi event l
 &emsp;**Địa điểm:** Trực tuyến (YouTube Livestream)
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự trực tuyến
+
+---
+
+### [Event 5](4.5-Event5/)
+&emsp;**Tên sự kiện:** Agentic AI Build Week Hackathon
+
+&emsp;**Thời gian:** 25/07/2026
+
+&emsp;**Địa điểm:** Sự kiện cộng đồng AWS Study Group
+
+&emsp;**Vai trò trong sự kiện:** Người tham dự

@@ -45,7 +45,7 @@ I approached every week with a proactive mindset, met my assigned assignments an
 - The entire application achieved consistent bilingual support across all screens.
 - Seed data was stable and reusable across all demo runs with no duplicate-record errors.
 - Completed the AWS learning roadmap across **12 weeks** covering **15+ services**: EC2, IAM, VPC, S3, RDS, CloudFront, Auto Scaling, CloudWatch, DynamoDB, ElastiCache, Lambda, Elastic Beanstalk, Amplify, AWS Backup, IAM Identity Center and Grafana + CloudWatch integration.
-- Published **3 technical blog posts** on AWS Study Group VN and attended **4 community events**.
+- Published **3 technical blog posts** on AWS Study Group VN and attended **5 community events**.
 
 ---
 
@@ -97,7 +97,7 @@ Weeks 7-9 required simultaneous progress on the employee portal, localization, s
 
 **Within the First Cloud AI Journey program:**
 - Published **3 technical blog posts** on AWS Study Group VN covering Amazon EKS control plane egress routing, EKS Auto Mode + Istio Ambient Mesh integration and AWS Continuum - contributing knowledge back to the broader FCAJ learning community.
-- Attended and documented **4 community events** (Community Sharing Day, AWS Community Day, FC Community Day, AWS & Swinburne Vietnam Study Tour) with structured takeaways shared in the workshop report.
+- Attended and documented **5 community events** (Community Sharing Day, AWS Community Day, FC Community Day, AWS & Swinburne Vietnam Study Tour, Agentic AI Build Week Hackathon) with structured takeaways shared in the workshop report.
 
 ---
 

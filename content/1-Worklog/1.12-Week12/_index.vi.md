@@ -35,5 +35,5 @@ pre: " <b> 1.12. </b> "
 * Hoàn thành báo cáo workshop song ngữ (Việt/Anh) đầy đủ trên trang Hugo, bao gồm tất cả các phần theo yêu cầu.
 * Nộp báo cáo thực tập tốt nghiệp HUTECH đúng hạn, trình bày đầy đủ tổng quan đơn vị thực tập, nội dung công việc, phương pháp và kết quả đạt được.
 * Dự án nhóm EAM Workspace đã sẵn sàng demo: frontend và backend triển khai trên AWS, seed data đã nạp, tất cả luồng nghiệp vụ chính đã được kiểm tra end-to-end.
-* Hoàn thành tất cả các deliverable cá nhân: 3 bài blog đã đăng, 4 sự kiện cộng đồng đã tham dự và có bài thu hoạch, Employee Portal đã xây dựng và kiểm thử, QA checklist và demo script đã hoàn thiện.
+* Hoàn thành tất cả các deliverable cá nhân: 3 bài blog đã đăng, 5 sự kiện cộng đồng đã tham dự và có bài thu hoạch, Employee Portal đã xây dựng và kiểm thử, QA checklist và demo script đã hoàn thiện.
 * Kết thúc kỳ thực tập với nền tảng vững chắc về các dịch vụ AWS (EC2, IAM, VPC, S3, RDS, CloudFront, CloudWatch, Elastic Beanstalk, Amplify, DynamoDB, ...), phát triển full-stack React/Node.js và kinh nghiệm triển khai cloud thực tế.

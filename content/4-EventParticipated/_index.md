@@ -8,7 +8,7 @@ pre: " <b> 4. </b> "
 
 > In this section, I list and describe detail the events participated in during internship.
 
-During my internship, I participated in four events. Each one was a memorable experience that provided new, interesting and useful knowledge.
+During my internship, I participated in five events. Each one was a memorable experience that provided new, interesting and useful knowledge.
 
 ### [Event 1](4.1-Event1/)
 &emsp;**Event Name:** Community Sharing Day
@@ -51,3 +51,14 @@ During my internship, I participated in four events. Each one was a memorable ex
 &emsp;**Location:** Online (YouTube Livestream)
 
 &emsp;**Role:** Online attendee
+
+---
+
+### [Event 5](4.5-Event5/)
+&emsp;**Event Name:** Agentic AI Build Week Hackathon
+
+&emsp;**Date & Time:** July 25, 2026
+
+&emsp;**Location:** AWS Study Group community event
+
+&emsp;**Role:** Attendee
